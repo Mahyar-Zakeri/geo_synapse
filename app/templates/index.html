@@ -12,25 +12,27 @@
   <link rel="stylesheet" href="/static/vendor/leaflet.css">
   <link rel="stylesheet" href="/static/styles.css?v={{ asset_versions['styles.css'] }}">
   <script src="/static/vendor/leaflet.js"></script>
+  <script defer src="/static/language.js"></script>
   <script defer src="/static/dashboard.js?v={{ asset_versions['dashboard.js'] }}"></script>
 </head>
 
 <body class="dark-theme">
   <aside class="sidebar">
     <a class="wordmark" href="/">GeoSynapse<span> پایش هوشمند محیط پیاده روی</span></a>
-    <div class="sidebar-label">بخش‌های سامانه</div>
+    <div class="sidebar-label" data-en="Sections">بخش‌های سامانه</div>
     <nav aria-label="بخش‌های سامانه">
-      <button class="nav-button active" data-tab="collection">گردآوری تصاویر</button>
-      <button class="nav-button" data-tab="images">تصاویر و کنترل کیفیت</button>
-      <button class="nav-button" data-tab="results">ارزیابی و نتایج</button>
-      <button class="nav-button" data-tab="method">چارچوب روش پژوهش</button>
-      <a id="survey-link" href="/survey" target="_blank" rel="noopener">فرم ارزیابی انسانی ↗</a>
+      <button class="nav-button active" data-tab="collection" data-en="Image collection">گردآوری تصاویر</button>
+      <button class="nav-button" data-tab="images" data-en="Images and quality control">تصاویر و کنترل کیفیت</button>
+      <button class="nav-button" data-tab="results" data-en="Evaluation and results">ارزیابی و نتایج</button>
+      <button class="nav-button" data-tab="method" data-en="Research methodology">چارچوب روش پژوهش</button>
+      <a id="survey-link" href="/survey" target="_blank" rel="noopener" data-en="Human assessment form ↗">فرم ارزیابی انسانی ↗</a>
     </nav>
   </aside>
 
   <div class="workspace">
     <header class="topbar">
       <div class="topbar-actions">
+        <button id="language-toggle" class="quiet button" type="button" aria-label="Change language">English (preview)</button>
         <div class="station-picker">
           <label for="station">ایستگاه مطالعه:</label>
           <select id="station" aria-label="انتخاب ایستگاه"></select>
