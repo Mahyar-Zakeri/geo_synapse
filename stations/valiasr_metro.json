@@ -1,0 +1,14 @@
+{
+  "station_id": "TEH_METRO_TEATR_SHAHR",
+  "station_name_fa": "مترو ولیعصر (تئاتر شهر)",
+  "city": "Tehran",
+  "center_lat": 35.7012551,
+  "center_lon": 51.4052694,
+  "buffer_radius_meters": 100.0,
+  "point_prefix": "TEATR",
+  "geometry_status": "user_placed_network",
+  "sampling_step_meters": 25,
+  "corridors": [],
+  "primary_study": true,
+  "archived_stations": ["TEH_METRO_VALIASR_PILOT"]
+}

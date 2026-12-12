@@ -1,0 +1,12 @@
+{
+  "station_id": "TEH_METRO_VALIASR",
+  "station_name_fa": "ایستگاه مترو میدان ولیعصر",
+  "city": "Tehran",
+  "center_lat": 35.715866,
+  "center_lon": 51.4239789,
+  "buffer_radius_meters": 450.0,
+  "point_prefix": "VALIASR",
+  "geometry_status": "user_placed_network",
+  "sampling_step_meters": 25,
+  "corridors": []
+}

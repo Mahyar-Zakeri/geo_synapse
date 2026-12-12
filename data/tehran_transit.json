@@ -1,0 +1,1142 @@
+[
+  {
+    "id": "M1_TAJRISH",
+    "name_fa": "میدان تجریش",
+    "name_en": "Tajrish",
+    "type": "metro",
+    "line": "خط ۱",
+    "line_color": "#ef4444",
+    "lat": 35.8055,
+    "lon": 51.4312
+  },
+  {
+    "id": "M1_GHEYTARIYEH",
+    "name_fa": "قیطریه",
+    "name_en": "Gheytariyeh",
+    "type": "metro",
+    "line": "خط ۱",
+    "line_color": "#ef4444",
+    "lat": 35.7958,
+    "lon": 51.4398
+  },
+  {
+    "id": "M1_SHAHID_SADR",
+    "name_fa": "شهید صدر",
+    "name_en": "Shahid Sadr",
+    "type": "metro",
+    "line": "خط ۱",
+    "line_color": "#ef4444",
+    "lat": 35.7891,
+    "lon": 51.4384
+  },
+  {
+    "id": "M1_GHOLHAK",
+    "name_fa": "قلهک",
+    "name_en": "Gholhak",
+    "type": "metro",
+    "line": "خط ۱",
+    "line_color": "#ef4444",
+    "lat": 35.7766,
+    "lon": 51.4369
+  },
+  {
+    "id": "M1_SHARIATI",
+    "name_fa": "دکتر شریعتی",
+    "name_en": "Dr. Shariati",
+    "type": "metro",
+    "line": "خط ۱",
+    "line_color": "#ef4444",
+    "lat": 35.7668,
+    "lon": 51.4426
+  },
+  {
+    "id": "M1_MIRDAMAD",
+    "name_fa": "میرداماد",
+    "name_en": "Mirdamad",
+    "type": "metro",
+    "line": "خط ۱",
+    "line_color": "#ef4444",
+    "lat": 35.7583,
+    "lon": 51.4326
+  },
+  {
+    "id": "M1_HAGHANI",
+    "name_fa": "شهید حقانی",
+    "name_en": "Shahid Haghani",
+    "type": "metro",
+    "line": "خط ۱",
+    "line_color": "#ef4444",
+    "lat": 35.7533,
+    "lon": 51.4239
+  },
+  {
+    "id": "M1_HEMAT",
+    "name_fa": "شهید همت",
+    "name_en": "Shahid Hemmat",
+    "type": "metro",
+    "line": "خط ۱",
+    "line_color": "#ef4444",
+    "lat": 35.7441,
+    "lon": 51.4231
+  },
+  {
+    "id": "M1_MOSALLA",
+    "name_fa": "مصلی امام خمینی",
+    "name_en": "Mosalla",
+    "type": "metro",
+    "line": "خط ۱",
+    "line_color": "#ef4444",
+    "lat": 35.7369,
+    "lon": 51.4241
+  },
+  {
+    "id": "M1_BEHESHTI",
+    "name_fa": "شهید بهشتی",
+    "name_en": "Shahid Beheshti",
+    "type": "metro",
+    "line": "خط ۱ و ۳",
+    "line_color": "#ef4444",
+    "lat": 35.7303,
+    "lon": 51.4262
+  },
+  {
+    "id": "M1_MOFATTEH",
+    "name_fa": "شهید مفتح",
+    "name_en": "Shahid Mofatteh",
+    "type": "metro",
+    "line": "خط ۱",
+    "line_color": "#ef4444",
+    "lat": 35.7225,
+    "lon": 51.4268
+  },
+  {
+    "id": "M1_HAFTETIR",
+    "name_fa": "شهدای هفتم تیر",
+    "name_en": "Haft-e Tir",
+    "type": "metro",
+    "line": "خط ۱ و ۶",
+    "line_color": "#ef4444",
+    "lat": 35.7153,
+    "lon": 51.4247
+  },
+  {
+    "id": "M1_TALEGHANI",
+    "name_fa": "طالقانی",
+    "name_en": "Taleghani",
+    "type": "metro",
+    "line": "خط ۱",
+    "line_color": "#ef4444",
+    "lat": 35.7077,
+    "lon": 51.4239
+  },
+  {
+    "id": "M1_DARVAZEHDOWLAT",
+    "name_fa": "دروازه دولت",
+    "name_en": "Darvazeh Dowlat",
+    "type": "metro",
+    "line": "خط ۱ و ۴",
+    "line_color": "#ef4444",
+    "lat": 35.7018,
+    "lon": 51.4244
+  },
+  {
+    "id": "M1_SAADI",
+    "name_fa": "سعدی",
+    "name_en": "Saadi",
+    "type": "metro",
+    "line": "خط ۱",
+    "line_color": "#ef4444",
+    "lat": 35.6922,
+    "lon": 51.4219
+  },
+  {
+    "id": "M1_IMAMKHOMEINI",
+    "name_fa": "امام خمینی (ره)",
+    "name_en": "Imam Khomeini",
+    "type": "metro",
+    "line": "خط ۱ و ۲",
+    "line_color": "#ef4444",
+    "lat": 35.6853,
+    "lon": 51.4206
+  },
+  {
+    "id": "M1_PANZDAHEKHORDAD",
+    "name_fa": "پانزده خرداد",
+    "name_en": "15 Khordad",
+    "type": "metro",
+    "line": "خط ۱",
+    "line_color": "#ef4444",
+    "lat": 35.6764,
+    "lon": 51.42
+  },
+  {
+    "id": "M1_KHAYYAM",
+    "name_fa": "خیام",
+    "name_en": "Khayyam",
+    "type": "metro",
+    "line": "خط ۱",
+    "line_color": "#ef4444",
+    "lat": 35.6711,
+    "lon": 51.4194
+  },
+  {
+    "id": "M1_MEYDANMOLAVI",
+    "name_fa": "میدان محمدیه (مولوی)",
+    "name_en": "Mohammadieh",
+    "type": "metro",
+    "line": "خط ۱ و ۷",
+    "line_color": "#ef4444",
+    "lat": 35.6669,
+    "lon": 51.42
+  },
+  {
+    "id": "M1_SHOUSH",
+    "name_fa": "شوش",
+    "name_en": "Shoush",
+    "type": "metro",
+    "line": "خط ۱",
+    "line_color": "#ef4444",
+    "lat": 35.6569,
+    "lon": 51.4208
+  },
+  {
+    "id": "M1_TERMINALJONOOB",
+    "name_fa": "پایانه جنوب",
+    "name_en": "Terminal Jonoob",
+    "type": "metro",
+    "line": "خط ۱",
+    "line_color": "#ef4444",
+    "lat": 35.6483,
+    "lon": 51.4222
+  },
+  {
+    "id": "M1_SHAHRE_REY",
+    "name_fa": "شهر ری",
+    "name_en": "Shahr-e Rey",
+    "type": "metro",
+    "line": "خط ۱",
+    "line_color": "#ef4444",
+    "lat": 35.5975,
+    "lon": 51.4333
+  },
+  {
+    "id": "M2_FARHANGSARA",
+    "name_fa": "فرهنگسرا",
+    "name_en": "Farhangsara",
+    "type": "metro",
+    "line": "خط ۲",
+    "line_color": "#3b82f6",
+    "lat": 35.7408,
+    "lon": 51.5367
+  },
+  {
+    "id": "M2_TEHRANPARS",
+    "name_fa": "تهرانپارس",
+    "name_en": "Tehranpars",
+    "type": "metro",
+    "line": "خط ۲",
+    "line_color": "#3b82f6",
+    "lat": 35.7317,
+    "lon": 51.5283
+  },
+  {
+    "id": "M2_BAGHERI",
+    "name_fa": "شهید باقری",
+    "name_en": "Shahid Bagheri",
+    "type": "metro",
+    "line": "خط ۲",
+    "line_color": "#3b82f6",
+    "lat": 35.7311,
+    "lon": 51.5133
+  },
+  {
+    "id": "M2_ELMOSANAT",
+    "name_fa": "دانشگاه علم و صنعت",
+    "name_en": "Elm-o-Sanat",
+    "type": "metro",
+    "line": "خط ۲",
+    "line_color": "#3b82f6",
+    "lat": 35.7333,
+    "lon": 51.4983
+  },
+  {
+    "id": "M2_SARSABZ",
+    "name_fa": "سرسبز",
+    "name_en": "Sarsabz",
+    "type": "metro",
+    "line": "خط ۲",
+    "line_color": "#3b82f6",
+    "lat": 35.7344,
+    "lon": 51.4858
+  },
+  {
+    "id": "M2_JANBAZAN",
+    "name_fa": "جانبازان",
+    "name_en": "Janbazan",
+    "type": "metro",
+    "line": "خط ۲",
+    "line_color": "#3b82f6",
+    "lat": 35.7314,
+    "lon": 51.4744
+  },
+  {
+    "id": "M2_FADAK",
+    "name_fa": "فدک",
+    "name_en": "Fadak",
+    "type": "metro",
+    "line": "خط ۲",
+    "line_color": "#3b82f6",
+    "lat": 35.7272,
+    "lon": 51.4658
+  },
+  {
+    "id": "M2_SABALAN",
+    "name_fa": "سبلان",
+    "name_en": "Sabalan",
+    "type": "metro",
+    "line": "خط ۲",
+    "line_color": "#3b82f6",
+    "lat": 35.7194,
+    "lon": 51.4589
+  },
+  {
+    "id": "M2_MADANI",
+    "name_fa": "شهید مدنی",
+    "name_en": "Shahid Madani",
+    "type": "metro",
+    "line": "خط ۲",
+    "line_color": "#3b82f6",
+    "lat": 35.7117,
+    "lon": 51.4489
+  },
+  {
+    "id": "M2_EMAMHOSSEIN",
+    "name_fa": "امام حسین (ع)",
+    "name_en": "Emam Hossein",
+    "type": "metro",
+    "line": "خط ۲ و ۶",
+    "line_color": "#3b82f6",
+    "lat": 35.7033,
+    "lon": 51.4447
+  },
+  {
+    "id": "M2_DARVAZEHSHEMIRAN",
+    "name_fa": "دروازه شمیران",
+    "name_en": "Darvazeh Shemiran",
+    "type": "metro",
+    "line": "خط ۲ و ۴",
+    "line_color": "#3b82f6",
+    "lat": 35.6989,
+    "lon": 51.4383
+  },
+  {
+    "id": "M2_BAHARESTAN",
+    "name_fa": "بهارستان",
+    "name_en": "Baharestan",
+    "type": "metro",
+    "line": "خط ۲",
+    "line_color": "#3b82f6",
+    "lat": 35.6936,
+    "lon": 51.43
+  },
+  {
+    "id": "M2_MELLAT",
+    "name_fa": "ملت",
+    "name_en": "Mellat",
+    "type": "metro",
+    "line": "خط ۲",
+    "line_color": "#3b82f6",
+    "lat": 35.6886,
+    "lon": 51.4278
+  },
+  {
+    "id": "M2_HASANABAD",
+    "name_fa": "حسن‌آباد",
+    "name_en": "Hasan Abad",
+    "type": "metro",
+    "line": "خط ۲",
+    "line_color": "#3b82f6",
+    "lat": 35.6869,
+    "lon": 51.4114
+  },
+  {
+    "id": "M2_IMAMALI",
+    "name_fa": "دانشگاه امام علی (ع)",
+    "name_en": "Daneshgah Imam Ali",
+    "type": "metro",
+    "line": "خط ۲ و ۳",
+    "line_color": "#3b82f6",
+    "lat": 35.6889,
+    "lon": 51.4039
+  },
+  {
+    "id": "M2_HORR",
+    "name_fa": "میدان حر",
+    "name_en": "Meydan Horr",
+    "type": "metro",
+    "line": "خط ۲",
+    "line_color": "#3b82f6",
+    "lat": 35.6897,
+    "lon": 51.3917
+  },
+  {
+    "id": "M2_NAVAB",
+    "name_fa": "شهید نواب صفوی",
+    "name_en": "Navab-e Safavi",
+    "type": "metro",
+    "line": "خط ۲ و ۷",
+    "line_color": "#3b82f6",
+    "lat": 35.6908,
+    "lon": 51.3786
+  },
+  {
+    "id": "M2_SHADEMAN",
+    "name_fa": "شادمان",
+    "name_en": "Shademan",
+    "type": "metro",
+    "line": "خط ۲ و ۴",
+    "line_color": "#3b82f6",
+    "lat": 35.6978,
+    "lon": 51.3658
+  },
+  {
+    "id": "M2_SHARIF",
+    "name_fa": "دانشگاه شریف",
+    "name_en": "Daneshgah Sharif",
+    "type": "metro",
+    "line": "خط ۲",
+    "line_color": "#3b82f6",
+    "lat": 35.7028,
+    "lon": 51.3533
+  },
+  {
+    "id": "M2_TARASHT",
+    "name_fa": "طرشت",
+    "name_en": "Tarasht",
+    "type": "metro",
+    "line": "خط ۲",
+    "line_color": "#3b82f6",
+    "lat": 35.7072,
+    "lon": 51.3414
+  },
+  {
+    "id": "M2_SADEGHIYEH",
+    "name_fa": "تهران (صادقیه)",
+    "name_en": "Tehran (Sadeghiyeh)",
+    "type": "metro",
+    "line": "خط ۲ و ۵",
+    "line_color": "#3b82f6",
+    "lat": 35.7208,
+    "lon": 51.3386
+  },
+  {
+    "id": "M3_GHAEM",
+    "name_fa": "قائم",
+    "name_en": "Ghaem",
+    "type": "metro",
+    "line": "خط ۳",
+    "line_color": "#06b6d4",
+    "lat": 35.7997,
+    "lon": 51.5233
+  },
+  {
+    "id": "M3_NOBONYAD",
+    "name_fa": "نوبنیاد",
+    "name_en": "Nobonyad",
+    "type": "metro",
+    "line": "خط ۳",
+    "line_color": "#06b6d4",
+    "lat": 35.7942,
+    "lon": 51.4794
+  },
+  {
+    "id": "M3_HERAVI",
+    "name_fa": "میدان هروی",
+    "name_en": "Heravi",
+    "type": "metro",
+    "line": "خط ۳",
+    "line_color": "#06b6d4",
+    "lat": 35.7667,
+    "lon": 51.4789
+  },
+  {
+    "id": "M3_ZEYNODDIN",
+    "name_fa": "شهید زین‌الدین",
+    "name_en": "Zeyn-o-ddin",
+    "type": "metro",
+    "line": "خط ۳",
+    "line_color": "#06b6d4",
+    "lat": 35.7558,
+    "lon": 51.4647
+  },
+  {
+    "id": "M3_KHAJEH_ABDOLLAH",
+    "name_fa": "خواجه عبدالله انصاری",
+    "name_en": "Khajeh Abdollah",
+    "type": "metro",
+    "line": "خط ۳",
+    "line_color": "#06b6d4",
+    "lat": 35.7461,
+    "lon": 51.4533
+  },
+  {
+    "id": "M3_SAYYAD",
+    "name_fa": "شهید صیاد شیرازی",
+    "name_en": "Sayyad Shirazi",
+    "type": "metro",
+    "line": "خط ۳",
+    "line_color": "#06b6d4",
+    "lat": 35.7375,
+    "lon": 51.4472
+  },
+  {
+    "id": "M3_GHODDOUSI",
+    "name_fa": "شهید قدوسی",
+    "name_en": "Shahid Ghoddousi",
+    "type": "metro",
+    "line": "خط ۳",
+    "line_color": "#06b6d4",
+    "lat": 35.7308,
+    "lon": 51.4417
+  },
+  {
+    "id": "M3_SOHREVARDI",
+    "name_fa": "سهروردی",
+    "name_en": "Sohrevardi",
+    "type": "metro",
+    "line": "خط ۳",
+    "line_color": "#06b6d4",
+    "lat": 35.7247,
+    "lon": 51.4344
+  },
+  {
+    "id": "M3_MIRZAYESHIRAZI",
+    "name_fa": "میرزای شیرازی",
+    "name_en": "Mirza-ye Shirazi",
+    "type": "metro",
+    "line": "خط ۳",
+    "line_color": "#06b6d4",
+    "lat": 35.7258,
+    "lon": 51.4167
+  },
+  {
+    "id": "M3_MEYDANJAHAD",
+    "name_fa": "میدان جهاد (فاطمی)",
+    "name_en": "Meydan Jahad",
+    "type": "metro",
+    "line": "خط ۳",
+    "line_color": "#06b6d4",
+    "lat": 35.7194,
+    "lon": 51.4086
+  },
+  {
+    "id": "M3_VALIASR",
+    "name_fa": "میدان ولیعصر (عج)",
+    "name_en": "Meydan-e Valiasr",
+    "type": "metro",
+    "line": "خط ۳ و ۶",
+    "line_color": "#06b6d4",
+    "lat": 35.7115655,
+    "lon": 51.4070003
+  },
+  {
+    "id": "M3_TEATRESHAHR",
+    "name_fa": "مترو ولیعصر (تئاتر شهر، چهارراه ولیعصر)",
+    "name_en": "Teatr-e Shahr (Vali Asr Metro)",
+    "type": "metro",
+    "line": "خط ۳ و ۴",
+    "line_color": "#06b6d4",
+    "lat": 35.7012551,
+    "lon": 51.4052694
+  },
+  {
+    "id": "M3_MONIRIYEH",
+    "name_fa": "منیریه",
+    "name_en": "Moniriyeh",
+    "type": "metro",
+    "line": "خط ۳",
+    "line_color": "#06b6d4",
+    "lat": 35.6833,
+    "lon": 51.4017
+  },
+  {
+    "id": "M3_MAHDIYEH",
+    "name_fa": "مهدیه",
+    "name_en": "Mahdiyeh",
+    "type": "metro",
+    "line": "خط ۳ و ۷",
+    "line_color": "#06b6d4",
+    "lat": 35.6728,
+    "lon": 51.3997
+  },
+  {
+    "id": "M3_RAHAHAN",
+    "name_fa": "راه‌آهن",
+    "name_en": "Rahahan",
+    "type": "metro",
+    "line": "خط ۳",
+    "line_color": "#06b6d4",
+    "lat": 35.6606,
+    "lon": 51.3986
+  },
+  {
+    "id": "M3_JAVADIYEH",
+    "name_fa": "جوادیه",
+    "name_en": "Javadiyeh",
+    "type": "metro",
+    "line": "خط ۳",
+    "line_color": "#06b6d4",
+    "lat": 35.6558,
+    "lon": 51.3922
+  },
+  {
+    "id": "M3_AZADEGAN",
+    "name_fa": "آزادگان",
+    "name_en": "Azadegan",
+    "type": "metro",
+    "line": "خط ۳",
+    "line_color": "#06b6d4",
+    "lat": 35.6133,
+    "lon": 51.3533
+  },
+  {
+    "id": "M4_KOLAHOOZ",
+    "name_fa": "شهید کلاهدوز",
+    "name_en": "Kolahdooz",
+    "type": "metro",
+    "line": "خط ۴",
+    "line_color": "#eab308",
+    "lat": 35.6983,
+    "lon": 51.4983
+  },
+  {
+    "id": "M4_NABARD",
+    "name_fa": "نبرد",
+    "name_en": "Nabard",
+    "type": "metro",
+    "line": "خط ۴",
+    "line_color": "#eab308",
+    "lat": 35.6967,
+    "lon": 51.4867
+  },
+  {
+    "id": "M4_PIROUZI",
+    "name_fa": "پیروزی",
+    "name_en": "Pirouzi",
+    "type": "metro",
+    "line": "خط ۴",
+    "line_color": "#eab308",
+    "lat": 35.6961,
+    "lon": 51.4733
+  },
+  {
+    "id": "M4_SHOHADA",
+    "name_fa": "میدان شهدا",
+    "name_en": "Meydan Shohada",
+    "type": "metro",
+    "line": "خط ۴ و ۶",
+    "line_color": "#eab308",
+    "lat": 35.6964,
+    "lon": 51.4503
+  },
+  {
+    "id": "M4_FERDOWSI",
+    "name_fa": "فردوسی",
+    "name_en": "Ferdowsi",
+    "type": "metro",
+    "line": "خط ۴",
+    "line_color": "#eab308",
+    "lat": 35.7017,
+    "lon": 51.415
+  },
+  {
+    "id": "M4_ENGHELAB",
+    "name_fa": "میدان انقلاب اسلامی",
+    "name_en": "Meydan Enghelab",
+    "type": "metro",
+    "line": "خط ۴",
+    "line_color": "#eab308",
+    "lat": 35.7008,
+    "lon": 51.3911
+  },
+  {
+    "id": "M4_TOWHID",
+    "name_fa": "توحید",
+    "name_en": "Towhid",
+    "type": "metro",
+    "line": "خط ۴ و ۷",
+    "line_color": "#eab308",
+    "lat": 35.7006,
+    "lon": 51.3769
+  },
+  {
+    "id": "M4_HABIBOLLAH",
+    "name_fa": "دکتر حبیب‌الله",
+    "name_en": "Habibollah",
+    "type": "metro",
+    "line": "خط ۴",
+    "line_color": "#eab308",
+    "lat": 35.6978,
+    "lon": 51.3589
+  },
+  {
+    "id": "M4_OSTADMOEIN",
+    "name_fa": "استاد معین",
+    "name_en": "Ostad Moein",
+    "type": "metro",
+    "line": "خط ۴",
+    "line_color": "#eab308",
+    "lat": 35.6989,
+    "lon": 51.3458
+  },
+  {
+    "id": "M4_AZADI",
+    "name_fa": "میدان آزادی",
+    "name_en": "Meydan Azadi",
+    "type": "metro",
+    "line": "خط ۴",
+    "line_color": "#eab308",
+    "lat": 35.6997,
+    "lon": 51.3364
+  },
+  {
+    "id": "M4_BIMEH",
+    "name_fa": "بیمه",
+    "name_en": "Bimeh",
+    "type": "metro",
+    "line": "خط ۴",
+    "line_color": "#eab308",
+    "lat": 35.7033,
+    "lon": 51.3217
+  },
+  {
+    "id": "M4_EKBATAN",
+    "name_fa": "شهرک اکباتان",
+    "name_en": "Ekbatan",
+    "type": "metro",
+    "line": "خط ۴",
+    "line_color": "#eab308",
+    "lat": 35.7083,
+    "lon": 51.3117
+  },
+  {
+    "id": "M4_ERAMESABZ",
+    "name_fa": "ارم سبز",
+    "name_en": "Eram-e Sabz",
+    "type": "metro",
+    "line": "خط ۴ و ۵",
+    "line_color": "#eab308",
+    "lat": 35.7194,
+    "lon": 51.3103
+  },
+  {
+    "id": "M6_BOOSTANLALEH",
+    "name_fa": "بوستان لاله",
+    "name_en": "Boostan Laleh",
+    "type": "metro",
+    "line": "خط ۶",
+    "line_color": "#ec4899",
+    "lat": 35.7111,
+    "lon": 51.3958
+  },
+  {
+    "id": "M6_KARGAR",
+    "name_fa": "کارگر",
+    "name_en": "Kargar",
+    "type": "metro",
+    "line": "خط ۶",
+    "line_color": "#ec4899",
+    "lat": 35.7083,
+    "lon": 51.3933
+  },
+  {
+    "id": "M6_TARBIATMODARES",
+    "name_fa": "دانشگاه تربیت مدرس",
+    "name_en": "Tarbiat Modares",
+    "type": "metro",
+    "line": "خط ۶ و ۷",
+    "line_color": "#ec4899",
+    "lat": 35.7272,
+    "lon": 51.3883
+  },
+  {
+    "id": "M6_MARZDARAN",
+    "name_fa": "مرزداران",
+    "name_en": "Marzdaran",
+    "type": "metro",
+    "line": "خط ۶",
+    "line_color": "#ec4899",
+    "lat": 35.7389,
+    "lon": 51.3533
+  },
+  {
+    "id": "M7_MEYDANSANAT",
+    "name_fa": "میدان صنعت",
+    "name_en": "Meydan Sanat",
+    "type": "metro",
+    "line": "خط ۷",
+    "line_color": "#a855f7",
+    "lat": 35.7533,
+    "lon": 51.3717
+  },
+  {
+    "id": "M7_BORJEMILAD",
+    "name_fa": "برج میلاد تهران",
+    "name_en": "Borj-e Milad",
+    "type": "metro",
+    "line": "خط ۷",
+    "line_color": "#a855f7",
+    "lat": 35.7458,
+    "lon": 51.3767
+  },
+  {
+    "id": "M7_GOFTEGOU",
+    "name_fa": "بوستان گفتگو",
+    "name_en": "Boostan Goftegou",
+    "type": "metro",
+    "line": "خط ۷",
+    "line_color": "#a855f7",
+    "lat": 35.7383,
+    "lon": 51.3817
+  },
+  {
+    "id": "M7_ROUDAKI",
+    "name_fa": "رودکی",
+    "name_en": "Roudaki",
+    "type": "metro",
+    "line": "خط ۷",
+    "line_color": "#a855f7",
+    "lat": 35.6833,
+    "lon": 51.3783
+  },
+  {
+    "id": "M7_KOMEIL",
+    "name_fa": "کمیل",
+    "name_en": "Komeil",
+    "type": "metro",
+    "line": "خط ۷",
+    "line_color": "#a855f7",
+    "lat": 35.6758,
+    "lon": 51.3783
+  },
+  {
+    "id": "M7_BERYANAK",
+    "name_fa": "بریانک",
+    "name_en": "Beryanak",
+    "type": "metro",
+    "line": "خط ۷",
+    "line_color": "#a855f7",
+    "lat": 35.6667,
+    "lon": 51.3778
+  },
+  {
+    "id": "BRT1_AZADI",
+    "name_fa": "پایانه آزادی (BRT)",
+    "name_en": "Azadi Terminal BRT",
+    "type": "brt",
+    "line": "خط ۱ بی‌آرتی",
+    "line_color": "#f59e0b",
+    "lat": 35.6997,
+    "lon": 51.3364
+  },
+  {
+    "id": "BRT1_OSTADMOEIN",
+    "name_fa": "استاد معین (BRT)",
+    "name_en": "Ostad Moein BRT",
+    "type": "brt",
+    "line": "خط ۱ بی‌آرتی",
+    "line_color": "#f59e0b",
+    "lat": 35.6991,
+    "lon": 51.3458
+  },
+  {
+    "id": "BRT1_BEHBOUDI",
+    "name_fa": "بهبودی (BRT)",
+    "name_en": "Behboudi BRT",
+    "type": "brt",
+    "line": "خط ۱ بی‌آرتی",
+    "line_color": "#f59e0b",
+    "lat": 35.7001,
+    "lon": 51.365
+  },
+  {
+    "id": "BRT1_TOWHID",
+    "name_fa": "توحید (BRT)",
+    "name_en": "Towhid BRT",
+    "type": "brt",
+    "line": "خط ۱ و ۴ بی‌آرتی",
+    "line_color": "#f59e0b",
+    "lat": 35.7006,
+    "lon": 51.3769
+  },
+  {
+    "id": "BRT1_GHARIB",
+    "name_fa": "دکتر قریب (BRT)",
+    "name_en": "Gharib BRT",
+    "type": "brt",
+    "line": "خط ۱ بی‌آرتی",
+    "line_color": "#f59e0b",
+    "lat": 35.7007,
+    "lon": 51.3833
+  },
+  {
+    "id": "BRT1_ENGHELAB",
+    "name_fa": "میدان انقلاب (BRT)",
+    "name_en": "Meydan Enghelab BRT",
+    "type": "brt",
+    "line": "خط ۱ بی‌آرتی",
+    "line_color": "#f59e0b",
+    "lat": 35.7008,
+    "lon": 51.3911
+  },
+  {
+    "id": "BRT1_DANESHGAHTEHRAN",
+    "name_fa": "دانشگاه تهران (BRT)",
+    "name_en": "Daneshgah Tehran BRT",
+    "type": "brt",
+    "line": "خط ۱ بی‌آرتی",
+    "line_color": "#f59e0b",
+    "lat": 35.7007,
+    "lon": 51.3975
+  },
+  {
+    "id": "BRT1_CHAHARRAHVALIASR",
+    "name_fa": "چهارراه ولیعصر (BRT)",
+    "name_en": "Chaharrah Valiasr BRT",
+    "type": "brt",
+    "line": "تقاطع خط ۱ و ۷ بی‌آرتی",
+    "line_color": "#f59e0b",
+    "lat": 35.7006,
+    "lon": 51.4039
+  },
+  {
+    "id": "BRT1_FERDOWSI",
+    "name_fa": "میدان فردوسی (BRT)",
+    "name_en": "Ferdowsi BRT",
+    "type": "brt",
+    "line": "خط ۱ بی‌آرتی",
+    "line_color": "#f59e0b",
+    "lat": 35.7017,
+    "lon": 51.415
+  },
+  {
+    "id": "BRT1_DARVAZEHDOWLAT",
+    "name_fa": "دروازه دولت (BRT)",
+    "name_en": "Darvazeh Dowlat BRT",
+    "type": "brt",
+    "line": "خط ۱ بی‌آرتی",
+    "line_color": "#f59e0b",
+    "lat": 35.7018,
+    "lon": 51.4244
+  },
+  {
+    "id": "BRT1_POLCHOOBI",
+    "name_fa": "پل چوبی (BRT)",
+    "name_en": "Pol-e Choobi BRT",
+    "type": "brt",
+    "line": "خط ۱ بی‌آرتی",
+    "line_color": "#f59e0b",
+    "lat": 35.7022,
+    "lon": 51.4344
+  },
+  {
+    "id": "BRT1_EMAMHOSSEIN",
+    "name_fa": "میدان امام حسین (BRT)",
+    "name_en": "Emam Hossein BRT",
+    "type": "brt",
+    "line": "خط ۱ و ۳ بی‌آرتی",
+    "line_color": "#f59e0b",
+    "lat": 35.7033,
+    "lon": 51.4447
+  },
+  {
+    "id": "BRT1_TEHRANPARS",
+    "name_fa": "چهارراه تهرانپارس (BRT)",
+    "name_en": "Tehranpars BRT",
+    "type": "brt",
+    "line": "خط ۱ بی‌آرتی",
+    "line_color": "#f59e0b",
+    "lat": 35.7289,
+    "lon": 51.5283
+  },
+  {
+    "id": "BRT7_TAJRISH",
+    "name_fa": "میدان تجریش (BRT ۷)",
+    "name_en": "Tajrish BRT",
+    "type": "brt",
+    "line": "خط ۷ بی‌آرتی",
+    "line_color": "#ea580c",
+    "lat": 35.8055,
+    "lon": 51.4312
+  },
+  {
+    "id": "BRT7_PESYAN",
+    "name_fa": "پسیان (BRT ۷)",
+    "name_en": "Pesyan BRT",
+    "type": "brt",
+    "line": "خط ۷ بی‌آرتی",
+    "line_color": "#ea580c",
+    "lat": 35.7983,
+    "lon": 51.4239
+  },
+  {
+    "id": "BRT7_PARKWAY",
+    "name_fa": "چهارراه پارک‌وی (BRT ۷)",
+    "name_en": "Parkway BRT",
+    "type": "brt",
+    "line": "خط ۴ و ۷ بی‌آرتی",
+    "line_color": "#ea580c",
+    "lat": 35.7917,
+    "lon": 51.4194
+  },
+  {
+    "id": "BRT7_AMANIYEH",
+    "name_fa": "امانیه (BRT ۷)",
+    "name_en": "Amaniyeh BRT",
+    "type": "brt",
+    "line": "خط ۷ بی‌آرتی",
+    "line_color": "#ea580c",
+    "lat": 35.7833,
+    "lon": 51.4167
+  },
+  {
+    "id": "BRT7_NIYAYESH",
+    "name_fa": "نیایش (BRT ۷)",
+    "name_en": "Niyayesh BRT",
+    "type": "brt",
+    "line": "خط ۷ بی‌آرتی",
+    "line_color": "#ea580c",
+    "lat": 35.7761,
+    "lon": 51.415
+  },
+  {
+    "id": "BRT7_PARKMELLAT",
+    "name_fa": "پارک ملت (BRT ۷)",
+    "name_en": "Park-e Mellat BRT",
+    "type": "brt",
+    "line": "خط ۷ بی‌آرتی",
+    "line_color": "#ea580c",
+    "lat": 35.77,
+    "lon": 51.4139
+  },
+  {
+    "id": "BRT7_MIRDAMAD",
+    "name_fa": "میرداماد - ولیعصر (BRT ۷)",
+    "name_en": "Mirdamad Valiasr BRT",
+    "type": "brt",
+    "line": "خط ۷ بی‌آرتی",
+    "line_color": "#ea580c",
+    "lat": 35.7583,
+    "lon": 51.4111
+  },
+  {
+    "id": "BRT7_VANAK",
+    "name_fa": "میدان ونک (BRT ۷)",
+    "name_en": "Meydan Vanak BRT",
+    "type": "brt",
+    "line": "خط ۷ بی‌آرتی",
+    "line_color": "#ea580c",
+    "lat": 35.755,
+    "lon": 51.41
+  },
+  {
+    "id": "BRT7_MOTAHARI",
+    "name_fa": "شهید مطهری - ولیعصر (BRT ۷)",
+    "name_en": "Motahari Valiasr BRT",
+    "type": "brt",
+    "line": "خط ۷ بی‌آرتی",
+    "line_color": "#ea580c",
+    "lat": 35.7272,
+    "lon": 51.4089
+  },
+  {
+    "id": "BRT7_FATEMI",
+    "name_fa": "میدان جهاد / فاطمی (BRT ۷)",
+    "name_en": "Fatemi Valiasr BRT",
+    "type": "brt",
+    "line": "خط ۷ بی‌آرتی",
+    "line_color": "#ea580c",
+    "lat": 35.7194,
+    "lon": 51.4086
+  },
+  {
+    "id": "BRT7_VALIASR",
+    "name_fa": "میدان ولیعصر (BRT ۷)",
+    "name_en": "Meydan Valiasr BRT",
+    "type": "brt",
+    "line": "خط ۷ بی‌آرتی",
+    "line_color": "#ea580c",
+    "lat": 35.7118,
+    "lon": 51.4085
+  },
+  {
+    "id": "BRT7_TALEGHANI",
+    "name_fa": "طالقانی - ولیعصر (BRT ۷)",
+    "name_en": "Taleghani Valiasr BRT",
+    "type": "brt",
+    "line": "خط ۷ بی‌آرتی",
+    "line_color": "#ea580c",
+    "lat": 35.7061,
+    "lon": 51.4055
+  },
+  {
+    "id": "BRT7_DANESHJOO",
+    "name_fa": "پارک دانشجو / تئاتر شهر (BRT ۷)",
+    "name_en": "Teatr-e Shahr BRT",
+    "type": "brt",
+    "line": "خط ۱ و ۷ بی‌آرتی",
+    "line_color": "#ea580c",
+    "lat": 35.7006,
+    "lon": 51.4039
+  },
+  {
+    "id": "BRT7_JOMHOURI",
+    "name_fa": "تقاطع جمهوری - ولیعصر (BRT ۷)",
+    "name_en": "Jomhouri Valiasr BRT",
+    "type": "brt",
+    "line": "خط ۷ بی‌آرتی",
+    "line_color": "#ea580c",
+    "lat": 35.6944,
+    "lon": 51.4031
+  },
+  {
+    "id": "BRT7_MONIRIYEH",
+    "name_fa": "منیریه (BRT ۷)",
+    "name_en": "Moniriyeh BRT",
+    "type": "brt",
+    "line": "خط ۷ بی‌آرتی",
+    "line_color": "#ea580c",
+    "lat": 35.6833,
+    "lon": 51.4017
+  },
+  {
+    "id": "BRT7_MAHDIYEH",
+    "name_fa": "مهدیه تهران (BRT ۷)",
+    "name_en": "Mahdiyeh BRT",
+    "type": "brt",
+    "line": "خط ۷ بی‌آرتی",
+    "line_color": "#ea580c",
+    "lat": 35.6728,
+    "lon": 51.3997
+  },
+  {
+    "id": "BRT7_MOKHTARI",
+    "name_fa": "مختاری (BRT ۷)",
+    "name_en": "Mokhtari BRT",
+    "type": "brt",
+    "line": "خط ۷ بی‌آرتی",
+    "line_color": "#ea580c",
+    "lat": 35.6661,
+    "lon": 51.3992
+  },
+  {
+    "id": "BRT7_RAHAHAN",
+    "name_fa": "میدان راه‌آهن (BRT ۷)",
+    "name_en": "Meydan Rahahan BRT",
+    "type": "brt",
+    "line": "خط ۷ بی‌آرتی",
+    "line_color": "#ea580c",
+    "lat": 35.6606,
+    "lon": 51.3986
+  }
+]

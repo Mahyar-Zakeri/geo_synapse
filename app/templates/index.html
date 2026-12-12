@@ -1,0 +1,478 @@
+<!doctype html>
+<html lang="fa" dir="rtl" data-theme="dark">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+  <title>GeoSynapse | پایش محیط پیاده ایستگاه‌های حمل‌ونقل همگانی</title>
+  <link rel="stylesheet" href="/static/vendor/leaflet.css">
+  <link rel="stylesheet" href="/static/styles.css?v={{ asset_versions['styles.css'] }}">
+  <script src="/static/vendor/leaflet.js"></script>
+  <script defer src="/static/dashboard.js?v={{ asset_versions['dashboard.js'] }}"></script>
+</head>
+
+<body class="dark-theme">
+  <aside class="sidebar">
+    <a class="wordmark" href="/">GeoSynapse<span> پایش هوشمند محیط پیاده روی</span></a>
+    <div class="sidebar-label">بخش‌های سامانه</div>
+    <nav aria-label="بخش‌های سامانه">
+      <button class="nav-button active" data-tab="collection">گردآوری تصاویر</button>
+      <button class="nav-button" data-tab="images">تصاویر و کنترل کیفیت</button>
+      <button class="nav-button" data-tab="results">ارزیابی و نتایج</button>
+      <button class="nav-button" data-tab="method">چارچوب روش پژوهش</button>
+      <a id="survey-link" href="/survey" target="_blank" rel="noopener">فرم ارزیابی انسانی ↗</a>
+    </nav>
+  </aside>
+
+  <div class="workspace">
+    <header class="topbar">
+      <div class="topbar-actions">
+        <div class="station-picker">
+          <label for="station">ایستگاه مطالعه:</label>
+          <select id="station" aria-label="انتخاب ایستگاه"></select>
+          <button id="refresh" class="icon-refresh-btn" type="button" title="تازه‌سازی اطلاعات" aria-label="تازه‌سازی">
+            <svg class="refresh-svg" viewBox="0 0 24 24" width="17" height="17" stroke="currentColor" stroke-width="2.2"
+              fill="none" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-1.19" />
+            </svg>
+          </button>
+          <button id="btn-add-station" class="add-station-btn" type="button" title="تعریف ایستگاه جدید">
+            <span>➕ ایستگاه جدید</span>
+          </button>
+        </div>
+
+        <button id="theme-toggle" class="quiet button theme-toggle-btn" title="تغییر حالت تیره / روشن"
+          aria-label="تغییر تم">
+          <span class="theme-icon">🌙</span> <span class="theme-label">حالت تیره</span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-heading">
+        <div>
+          <div class="eyebrow">سامانه پژوهش شهری و هوش مکانی</div>
+          <h1 id="page-title">گردآوری تصاویر نمونه و پیرامون ایستگاه</h1>
+          <p id="station-description">در حال بارگذاری ایستگاه مطالعه…</p>
+        </div>
+        <div class="actions">
+          <a id="export-csv" class="button secondary">دریافت فایل CSV</a>
+          <a id="export-geo" class="button secondary">دریافت GeoJSON</a>
+        </div>
+      </section>
+
+      <div id="notice" role="status" aria-live="polite" hidden></div>
+      <section class="metrics" id="metrics" aria-label="شاخص‌های کلی"></section>
+
+      <section id="collection" class="tab-panel">
+        <section class="panel pilot-overview" id="pilot-overview" aria-labelledby="pilot-title" hidden>
+          <div class="panel-heading">
+            <div><h2 id="pilot-title">پیشرفت پایلوت میدان ولیعصر</h2><p id="pilot-geometry"></p></div>
+            <a id="pilot-geometry-source" class="button secondary" target="_blank" rel="noopener noreferrer">منشأ هندسه</a>
+          </div>
+          <div id="pilot-progress" class="pilot-progress"></div>
+          <h3>پوشش منابع برای نقاط شبکه</h3>
+          <div id="pilot-coverage" class="pilot-coverage"></div>
+        </section>
+        
+
+        <div class="collection-layout">
+          <section class="panel map-panel">
+            <div class="panel-heading">
+              <div>
+                <h2>نقشه نقاط نمونه و حریم پیاده</h2>
+                <p id="geometry-note">روی نقشه کلیک کنید تا نقطه جدید با بافر ۱۰ متری ثبت شود.</p>
+              </div>
+              <div class="map-heading-tools">
+                <button id="toggle-add-point" class="map-tool-btn" type="button" title="افزودن نقطه با کلیک">
+                  <span class="tool-icon">📍</span>
+                  <span class="tool-label">افزودن نقطه با کلیک</span>
+                </button>
+                <button id="toggle-set-center" class="map-tool-btn" type="button"
+                  title="تنظیم مرکز و شعاع بافر ایستگاه">
+                  <span class="tool-icon">🎯</span>
+                  <span class="tool-label">تنظیم مرکز و بافر</span>
+                </button>
+                <button id="btn-clear-points" class="map-tool-btn danger-tool" type="button"
+                  title="حذف نقاط دستی این ایستگاه">
+                  <span class="tool-icon">🗑️</span>
+                  <span>حذف نقاط دستی</span>
+                </button>
+                <button id="toggle-metro-layer" class="map-tool-btn active-tool" type="button"
+                  title="نمایش/پنهان‌سازی ایستگاه‌های مترو تهران">
+                  <span class="tool-icon">🚇</span>
+                  <span class="tool-label">ایستگاه‌های مترو</span>
+                </button>
+                <button id="toggle-brt-layer" class="map-tool-btn active-tool" type="button"
+                  title="نمایش/پنهان‌سازی خطوط و ایستگاه‌های BRT تهران">
+                  <span class="tool-icon">🚌</span>
+                  <span class="tool-label">خطوط و ایستگاه‌های BRT</span>
+                </button>
+              </div>
+            </div>
+
+            <div id="map-mode-banner" class="map-mode-banner" hidden></div>
+            <div class="map-wrapper">
+              <div id="map-search-container" class="map-search-box">
+                <div class="search-input-wrapper">
+                  <span class="search-icon">🔍</span>
+                  <input id="map-search-input" type="text" placeholder="جستجوی ایستگاه مترو، BRT یا معابر تهران..."
+                    autocomplete="off">
+                  <button id="clear-map-search" type="button" class="clear-search-btn" title="پاک کردن جستجو"
+                    hidden>✕</button>
+                </div>
+                <div id="map-search-results" class="search-dropdown" hidden></div>
+              </div>
+              <div id="map" class="map-container" role="region" aria-label="نقشه تعاملی نمونه‌برداری پیاده"></div>
+            </div>
+            <div id="map-fallback-note" class="map-fallback-note" hidden>نمای شماتیک جایگزین نقشه</div>
+
+            <div class="map-legend">
+              <span><i class="legend-circle station-circle"></i> مرکز ایستگاه</span>
+              <span><i class="legend-line buffer-line"></i> <span id="map-radius-legend">حریم دایره‌ای ایستگاه</span></span>
+              <span><i class="legend-circle point-circle"></i> نقطه نمونه (دارای بافر ۱۰ متری)</span>
+              <span><i class="legend-circle complete-circle"></i> دارای تصویر معتبر</span>
+              <span><span class="legend-icon">🚇</span> ایستگاه مترو</span>
+              <span><span class="legend-icon">🚌</span> ایستگاه BRT</span>
+            </div>
+          </section>
+
+          <section class="panel inspector-panel">
+            <div id="point-inspector" class="inspector-content">
+              <div class="empty-state">
+                <h2>نقطه‌ای انتخاب نشده است</h2>
+                <p>برای بررسی مشخصات، جابجایی یا ثبت تصویر، یک نقطه را از روی نقشه یا جدول انتخاب کنید.</p>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <section class="panel table-panel">
+          <div class="panel-heading table-panel-heading">
+            <div class="table-heading-info">
+              <h2>فهرست نقاط نمونه‌برداری</h2>
+              <span id="table-total-badge" class="table-total-badge"></span>
+            </div>
+            <div class="table-controls">
+              <div class="table-search-box">
+                <span class="search-box-icon">🔍</span>
+                <input id="search" type="search" placeholder="جستجوی کد نقطه یا معبر..." aria-label="جستجوی نقطه">
+              </div>
+              <div class="table-filter-box">
+                <select id="status-filter" aria-label="فیلتر وضعیت نقاط">
+                  <option value="">✨ همه وضعیت‌ها</option>
+                  <option value="COMPLETE">🟢 تکمیل (دارای ۴ جهت)</option>
+                  <option value="PENDING_REVIEW">🟡 در انتظار بازبینی</option>
+                  <option value="PARTIAL">🔵 ناقص (بخشی از جهات)</option>
+                  <option value="NEEDS_COLLECTION">🟣 نیازمند تصویر</option>
+                </select>
+              </div>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>شناسه و موقعیت نقطه</th>
+                  <th>گوگل استریت‌ویو</th>
+                  <th>تصاویر تأییدشده</th>
+                  <th>وضعیت کلی</th>
+                </tr>
+              </thead>
+              <tbody id="points-body"></tbody>
+            </table>
+          </div>
+          <div id="table-count" class="table-footer"></div>
+        </section>
+      </section>
+
+      <section id="images" class="tab-panel" hidden>
+        <div class="gallery-hero-header">
+          <div class="gallery-title-box">
+            <h2>تصاویر تأییدشده <span id="stat-accepted-val"></span></h2>
+            <p class="images-subtitle">بخش دادهٔ عکس را در گردآوری مشخص کنید و سپس سه سطح پرامپت را اجرا کنید.</p>
+          </div>
+
+          <div class="gallery-header-actions">
+            <button type="button" class="secondary" data-tab="results">مشاهدهٔ نتایج</button>
+          </div>
+        </div>
+
+        <div id="image-grid" class="image-grid"></div>
+      </section>
+
+      <section id="results" class="tab-panel" hidden>
+        <section class="panel point-text-panel" aria-labelledby="point-text-title">
+          <div class="panel-heading">
+            <div>
+              <h2 id="point-text-title">توصیف پیاده‌رو به تفکیک نقطه</h2>
+              <p>نماهای تأییدشدهٔ هر نقطه با هم به مدل داده می‌شوند تا برای همان نقطه سه متن فارسی تولید شود.</p>
+            </div>
+            <div class="actions">
+              <a class="button secondary" href="/static/research/point-text-colab.ipynb?v={{ asset_versions['research/point-text-colab.ipynb'] }}" download>دفترچهٔ Colab</a>
+              <a class="button secondary" href="/static/research/run_point_text.py?v={{ asset_versions['research/run_point_text.py'] }}" download>اسکریپت اجرا</a>
+            </div>
+          </div>
+          <div class="point-text-prompts">
+            {% for key, label, prompt in point_text_prompts %}
+            <details>
+              <summary>پرامپت {{ label }}</summary>
+              <p>{{ prompt }}</p>
+            </details>
+            {% endfor %}
+            <details>
+              <summary>دستور مشترک سه سطح</summary>
+              <p>{{ point_text_rules }}</p>
+              <p>{{ point_text_recommendations }}</p>
+            </details>
+          </div>
+          <form id="point-text-export-form">
+            <div class="point-text-section">
+              <h3>انتخاب نقاط برای بسته</h3>
+              <p class="hint">فقط نقاط دارای نمای تأییدشده قابل انتخاب‌اند. هر نقطه با همهٔ نماهای تأییدشدهٔ خود وارد بسته می‌شود.</p>
+              <button id="select-all-point-text" class="secondary" type="button" disabled>انتخاب همهٔ نقاط قابل بسته‌بندی</button>
+              <div id="point-text-points"></div>
+              <div class="actions">
+                <button id="download-point-text" class="primary" type="submit" disabled>دانلود بستهٔ تصاویر (ZIP)</button>
+                <span id="point-text-bundle-status" role="status"></span>
+              </div>
+            </div>
+          </form>
+        </section>
+        <section class="panel point-text-panel" aria-labelledby="point-text-results-title">
+          <div class="panel-heading">
+            <div>
+              <h2 id="point-text-results-title">خروجی پردازش Colab</h2>
+              <p id="point-text-load-status" role="status">فایل point-text-results.json را انتخاب کنید.</p>
+            </div>
+            <div class="actions">
+              <input id="point-text-result-file" type="file" accept=".json,application/json" hidden>
+              <button id="load-point-text" type="button" class="primary">باز کردن JSON</button>
+              <select id="point-text-result-point" aria-label="انتخاب نقطه برای دیدن پاسخ" hidden></select>
+            </div>
+          </div>
+          <div id="point-text-result-output"></div>
+        </section>
+        <div class="panel-heading">
+          <h2>مقایسه با ارزیابی انسانی</h2>
+          <div class="actions">
+            <select id="experiment" aria-label="انتخاب آزمایش"></select>
+            <button id="load-results" class="secondary">بارگذاری نتایج</button>
+            <select id="indicator" aria-label="شاخص اعتبارسنجی"><option value="overall_quality">کیفیت کلی</option></select>
+            <button id="export-results" class="primary">خروجی نتایج (JSON)</button>
+          </div>
+        </div>
+        <p id="validation-status" class="hint" role="status"></p>
+        <div class="table-wrap" id="validation-results">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>گروه ارزیاب</th>
+                <th>سطح پرامپت</th>
+                <th>تصاویر مشترک</th>
+                <th>قابل قضاوت</th>
+                <th>MAE</th>
+                <th>RMSE</th>
+                <th>QWK</th>
+                <th>آلفای رتبه‌ای</th>
+              </tr>
+            </thead>
+            <tbody id="group-metrics"></tbody>
+          </table>
+        </div>
+        <details id="spatial-panel" class="panel">
+          <summary>تحلیل مکانی مسیرها</summary>
+          <p>پس از تعیین قطعات مسیر و اعتبارسنجی امتیازها، یک آزمایش و پرامپت را برای نقشه انتخاب کنید.</p>
+          <div class="actions">
+            <select id="spatial-prompt" aria-label="پرامپت برای تحلیل مکانی">
+              <option value="">انتخاب پرامپت برای نقشه</option>
+              <option value="BASE">ساده</option>
+              <option value="GUIDED">متوسط</option>
+              <option value="EXPERT">پیشرفته</option>
+            </select>
+            <button id="spatial-button" class="secondary">تحلیل مکانی</button>
+          </div>
+          <div id="spatial-results" class="spatial-wrap"></div>
+        </details>
+      </section>
+
+      <section id="method" class="tab-panel" hidden>
+        <div class="panel-heading">
+          <h2>چارچوب نظری و سنجه‌های ارزیابی</h2>
+        </div>
+        <div id="rubric-list" class="rubrics-grid"></div>
+      </section>
+    </main>
+  </div>
+
+  <!-- مودال تعریف ایستگاه جدید -->
+  <dialog id="station-dialog">
+    <form id="station-form">
+      <div class="dialog-heading">
+        <h2>➕ افزودن ایستگاه مطالعه جدید</h2>
+        <button type="button" class="close-dialog quiet" aria-label="بستن">✕</button>
+      </div>
+      <p class="hint">ایستگاه جدید با صفر نقطه نمونه اولیه ایجاد می‌شود تا بافر و نقاط را خودتان روی نقشه تعیین کنید.
+      </p>
+
+      <div class="form-grid">
+        <label>
+          نام فارسی ایستگاه:
+          <input name="station_name_fa" type="text" placeholder="مثال: ایستگاه مترو میدان ولیعصر" required>
+        </label>
+        <label>
+          شناسه انگلیسی ایستگاه:
+          <input name="station_id" type="text" dir="ltr" placeholder="مثال: TEH_METRO_VALIASR" required
+            pattern="[A-Za-z0-9_-]+">
+        </label>
+      </div>
+
+      <div class="form-grid">
+        <label>
+          عرض جغرافیایی مرکز (Latitude):
+          <input name="center_lat" type="number" min="-90" max="90" step="any" dir="ltr" placeholder="35.7118" required>
+        </label>
+        <label>
+          طول جغرافیایی مرکز (Longitude):
+          <input name="center_lon" type="number" min="-180" max="180" step="any" dir="ltr" placeholder="51.4069"
+            required>
+        </label>
+      </div>
+
+      <div class="form-grid">
+        <label>
+          شعاع حریم پیاده‌روی ایستگاه (متر):
+          <input name="buffer_radius_meters" type="number" min="50" max="5000" step="25" value="500" required>
+        </label>
+        <label>
+          پیشوند شناسه نقاط:
+          <input name="point_prefix" type="text" dir="ltr" placeholder="مثال: VALIASR">
+        </label>
+      </div>
+
+      <p class="form-error" role="alert"></p>
+      <div class="actions">
+        <button class="primary" type="submit">ایجاد و فعال‌سازی ایستگاه</button>
+        <button type="button" class="close-dialog quiet">انصراف</button>
+      </div>
+    </form>
+  </dialog>
+
+
+
+  <dialog id="point-preview-dialog" aria-labelledby="point-preview-title">
+    <div class="dialog-heading">
+      <h2 id="point-preview-title">پیش‌بررسی نمای گوگل</h2>
+      <button type="button" class="close-dialog quiet" aria-label="بستن">×</button>
+    </div>
+    <p id="point-preview-coordinates" dir="ltr"></p>
+    <p id="point-preview-status" role="status"></p>
+    <img id="point-preview-photo" alt="نمای شمال پانورامای گوگل" hidden>
+    <div id="point-preview-source"></div>
+    <p id="point-preview-error" class="form-error" role="alert"></p>
+    <div class="actions">
+      <button id="save-previewed-point" type="button" class="primary" hidden>تأیید موقعیت و نما</button>
+      <button id="save-unverified-point" type="button" class="secondary" hidden>ثبت فقط موقعیت نمونه</button>
+      <button type="button" class="close-dialog quiet">بازگشت به نقشه</button>
+    </div>
+  </dialog>
+
+  <dialog id="upload-dialog">
+    <form id="upload-form">
+      <div class="dialog-heading"><h2>ثبت تصویر برای بازبینی</h2><button type="button" class="close-dialog quiet" aria-label="بستن">×</button></div>
+      <p id="upload-point"></p>
+      <input name="station_id" type="hidden"><input name="point_id" type="hidden"><input name="source" type="hidden" value="GOOGLE_STREETVIEW">
+      <label>فایل یا تصویر چسبانده‌شده<input name="file" type="file" accept="image/jpeg,image/png,image/webp" required></label>
+      <div class="form-grid">
+        <label>جهت دید (درجه از شمال)<input name="azimuth_heading" type="number" min="0" max="359.999" step="any" required></label>
+        <label>عرض جغرافیایی واقعی دوربین<input name="image_latitude" type="number" min="-90" max="90" step="any" dir="ltr" required></label>
+        <label>طول جغرافیایی واقعی دوربین<input name="image_longitude" type="number" min="-180" max="180" step="any" dir="ltr" required></label>
+        <label>تاریخ برداشت (در صورت معلوم بودن)<input name="captured_at" placeholder="YYYY-MM-DD" dir="ltr"></label>
+        <label>پیوند تصویر در Google Maps<input name="source_url" type="url" placeholder="https://" dir="ltr" required></label>
+      </div>
+      <label>نام عکاس یا صاحب اثر<input name="attribution" required></label>
+      <label>مجوز ذخیره و ارزیابی پژوهشی<textarea name="license_note" required></textarea></label>
+      <p class="form-error" role="alert"></p>
+      <button class="primary" type="submit">ثبت برای بازبینی</button>
+    </form>
+  </dialog>
+
+  <dialog id="coverage-dialog">
+    <form id="coverage-form">
+      <div class="dialog-heading"><h2>ثبت مشاهدهٔ پوشش</h2><button type="button" class="close-dialog quiet" aria-label="بستن">×</button></div>
+      <p id="coverage-point"></p>
+      <input name="point_id" type="hidden">
+      <input name="source" type="hidden" value="GOOGLE_STREETVIEW">
+      <div class="form-grid">
+        <label>نتیجه<select name="status">
+          <option value="AVAILABLE">نمای خیابان مشاهده شد</option>
+          <option value="NO_COVERAGE">بررسی شد و پوشش پیدا نشد</option>
+          <option value="ACCESS_RESTRICTED">دسترسی یا مجوز محدود است</option>
+        </select></label>
+      </div>
+      <label>پیوند شواهد<input name="evidence_url" type="url" required dir="ltr"></label>
+      <label>یادداشت بررسی<textarea name="reason" minlength="5" maxlength="2000" required></textarea></label>
+      <p class="form-error" role="alert"></p>
+      <button class="primary" type="submit">ذخیره مشاهده</button>
+    </form>
+  </dialog>
+
+  <!-- مودال بازبینی و کنترل کیفیت تصویر -->
+  <dialog id="review-dialog" class="wide-dialog">
+    <form id="review-form">
+      <div class="dialog-heading" style="display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px;">
+        <div style="display: flex; align-items: center; gap: 10px;">
+          <h2 id="review-title" style="margin: 0; font-size: 16px;">بازبینی و تعیین وضعیت تصویر</h2>
+          <div id="review-status"></div>
+        </div>
+        <button type="button" class="close-dialog quiet" aria-label="بستن" style="font-size: 18px; cursor: pointer;">✕</button>
+      </div>
+      <div style="background: #090d16; border-radius: 8px; overflow: hidden; margin-bottom: 12px; display: flex; justify-content: center; align-items: center; min-height: 300px; max-height: 480px; border: 1px solid var(--border);">
+        <img id="review-image" alt="تصویر تحت بازبینی کیفیت" style="max-width: 100%; max-height: 480px; object-fit: contain; display: block;">
+      </div>
+      <div id="review-meta" class="hint" style="line-height: 1.8; margin-bottom: 14px;"></div>
+
+      <!-- دکمه‌های سریع تأیید، رد و حذف تصویر -->
+      <div id="review-fields">
+        <div class="form-grid">
+          <label>وضعیت بازبینی
+            <select name="status">
+              <option value="ACCEPTED">تأییدشده</option>
+              <option value="PENDING_REVIEW">در انتظار بازبینی</option>
+              <option value="REJECTED">ردشده / نامناسب</option>
+            </select>
+          </label>
+          <label>بخش دیتاست
+            <select name="dataset_split">
+              <option value="pilot">پایلوت و بررسی اولیه</option>
+              <option value="validation">اعتبارسنجی مدل</option>
+              <option value="main">دیتاست اصلی</option>
+            </select>
+          </label>
+        </div>
+        <div class="checklist" style="margin-top: 10px;">
+          <label><input type="checkbox" name="sidewalk_visible">سطح پیاده‌رو یا مسیر عبور عابر مشخص است.</label>
+          <label><input type="checkbox" name="location_verified">موقعیت و زاویه با نقشه تطابق دارد.</label>
+          <label><input type="checkbox" name="privacy_checked">حریم خصوصی چهره و پلاک‌ها رعایت شده است.</label>
+          <label><input type="checkbox" name="rights_confirmed">مجوز ذخیره و پردازش پژوهشی بررسی شده است.</label>
+        </div>
+
+      <label style="font-size: 13px; color: var(--text-muted);">یادداشت بازبینی (اختیاری)
+        <textarea name="notes" placeholder="یادداشت پژوهشگر یا توضیحات مربوط به کیفیت تصویر..." style="min-height: 50px;"></textarea>
+      </label>
+      <p class="form-error" role="alert" style="color: #ef4444; margin-top: 6px;"></p>
+      <div class="actions">
+        <button class="primary" type="submit">ذخیره بازبینی</button>
+        <button type="button" id="btn-quick-delete" class="secondary">حذف تصویر</button>
+      </div>
+      </div>
+    </form>
+  </dialog>
+
+</body>
+
+</html>

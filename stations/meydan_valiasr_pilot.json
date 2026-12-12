@@ -1,0 +1,264 @@
+{
+  "station_id": "TEH_METRO_VALIASR_PILOT",
+  "station_name_fa": "میدان ولیعصر – پایلوت",
+  "city": "Tehran",
+  "center_lat": 35.7115655,
+  "center_lon": 51.4070003,
+  "buffer_radius_meters": 450,
+  "point_prefix": "VALP",
+  "geometry_status": "osm_pilot_field_review_pending",
+  "sampling_step_meters": 25,
+  "pilot": {
+    "supersedes": "TEH_METRO_VALIASR",
+    "station_node": "https://www.openstreetmap.org/node/10760685493",
+    "geometry_attribution": "© OpenStreetMap contributors, ODbL 1.0",
+    "geometry_license": "https://www.openstreetmap.org/copyright",
+    "candidate_model": "qwen3-vl:2b-instruct",
+    "entrance_nodes": [
+      4780665323,
+      5078343294,
+      5108879548,
+      4174121393
+    ]
+  },
+  "corridors": [
+    {
+      "segment_id": "SEG_WEST",
+      "street_name": "پیاده‌رو غرب میدان و مسیر ورودی کشاورز",
+      "start": [
+        35.711647,
+        51.4062136
+      ],
+      "end": [
+        35.71236,
+        51.4068784
+      ],
+      "vertices": [
+        [
+          35.711647,
+          51.4062136
+        ],
+        [
+          35.711674,
+          51.4062774
+        ],
+        [
+          35.7116964,
+          51.4063264
+        ],
+        [
+          35.7117264,
+          51.4063893
+        ],
+        [
+          35.7117668,
+          51.4064406
+        ],
+        [
+          35.7118637,
+          51.4065201
+        ],
+        [
+          35.7119965,
+          51.4066136
+        ],
+        [
+          35.7120881,
+          51.4066595
+        ],
+        [
+          35.7122948,
+          51.4067798
+        ],
+        [
+          35.71236,
+          51.4068784
+        ]
+      ],
+      "sidewalk": "WEST",
+      "headings": [
+        20,
+        200
+      ],
+      "source_url": "https://www.openstreetmap.org/way/1297689563",
+      "source_version": 3
+    },
+    {
+      "segment_id": "SEG_SOUTHEAST",
+      "street_name": "پیاده‌رو جنوب‌شرقی میدان و ولیعصر جنوبی",
+      "start": [
+        35.7111646,
+        51.4073743
+      ],
+      "end": [
+        35.7104562,
+        51.4069296
+      ],
+      "vertices": [
+        [
+          35.7111646,
+          51.4073743
+        ],
+        [
+          35.7109946,
+          51.407125
+        ],
+        [
+          35.710782,
+          51.4069895
+        ],
+        [
+          35.7104562,
+          51.4069296
+        ]
+      ],
+      "sidewalk": "EAST",
+      "headings": [
+        20,
+        200
+      ],
+      "source_url": "https://www.openstreetmap.org/way/1299523568",
+      "source_version": 3
+    },
+    {
+      "segment_id": "SEG_SOUTH_CROSSING",
+      "street_name": "گذرگاه جنوبی میدان ولیعصر",
+      "start": [
+        35.7109946,
+        51.407125
+      ],
+      "end": [
+        35.7111007,
+        51.4067113
+      ],
+      "vertices": [
+        [
+          35.7109946,
+          51.407125
+        ],
+        [
+          35.7110331,
+          51.4069834
+        ],
+        [
+          35.711069,
+          51.4068357
+        ],
+        [
+          35.7111007,
+          51.4067113
+        ]
+      ],
+      "sidewalk": "CROSSING",
+      "headings": [
+        100,
+        280
+      ],
+      "source_url": "https://www.openstreetmap.org/way/1252233211",
+      "source_version": 2
+    },
+    {
+      "segment_id": "SEG_EAST",
+      "street_name": "پیاده‌رو ضلع شرقی میدان",
+      "start": [
+        35.7116833,
+        51.4076914
+      ],
+      "end": [
+        35.7118314,
+        51.4076578
+      ],
+      "vertices": [
+        [
+          35.7116833,
+          51.4076914
+        ],
+        [
+          35.7118314,
+          51.4076578
+        ]
+      ],
+      "sidewalk": "EAST",
+      "headings": [
+        0,
+        180
+      ],
+      "source_url": "https://www.openstreetmap.org/way/1231392407",
+      "source_version": 1
+    },
+    {
+      "segment_id": "SEG_NORTHEAST",
+      "street_name": "پیاده‌رو شمال‌شرقی میدان",
+      "start": [
+        35.7119675,
+        51.4076578
+      ],
+      "end": [
+        35.7120241,
+        51.4085012
+      ],
+      "vertices": [
+        [
+          35.7119675,
+          51.4076578
+        ],
+        [
+          35.7119566,
+          51.4077958
+        ],
+        [
+          35.7119566,
+          51.4079165
+        ],
+        [
+          35.7119611,
+          51.4081035
+        ],
+        [
+          35.7119697,
+          51.4081874
+        ],
+        [
+          35.7120241,
+          51.4085012
+        ]
+      ],
+      "sidewalk": "NORTH",
+      "headings": [
+        80,
+        260
+      ],
+      "source_url": "https://www.openstreetmap.org/way/1448194312",
+      "source_version": 1
+    },
+    {
+      "segment_id": "SEG_ENTRANCE_SE",
+      "street_name": "مسیر ورودی جنوب‌شرقی مترو",
+      "start": [
+        35.7112114,
+        51.407454
+      ],
+      "end": [
+        35.7111648,
+        51.4074545
+      ],
+      "vertices": [
+        [
+          35.7112114,
+          51.407454
+        ],
+        [
+          35.7111648,
+          51.4074545
+        ]
+      ],
+      "sidewalk": "ENTRANCE",
+      "headings": [
+        0,
+        180
+      ],
+      "source_url": "https://www.openstreetmap.org/way/485288458",
+      "source_version": 3
+    }
+  ]
+}

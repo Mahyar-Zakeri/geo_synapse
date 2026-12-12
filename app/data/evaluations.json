@@ -1,0 +1,2126 @@
+[
+  {
+    "evaluation_id": "EVAL_BASE_IMG_DD-ENG-WN-01_090",
+    "image_id": "IMG_DD-ENG-WN-01_090",
+    "evaluator_type": "MLLM_BASE",
+    "evaluator_id": "mllm_base_model",
+    "effective_sidewalk_width": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "General width"
+    },
+    "route_continuity": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Path observed"
+    },
+    "physical_obstacles": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Obstacles visible"
+    },
+    "surface_quality": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Surface visible"
+    },
+    "crossing_conditions": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Crossing visible"
+    },
+    "vegetation_greenery": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Trees present"
+    },
+    "route_legibility": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Wayfinding visible"
+    },
+    "vitality_activity": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Pedestrians visible"
+    },
+    "visual_enclosure": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Street scale"
+    },
+    "visual_clutter": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Clutter observed"
+    },
+    "overall_quality": 3.7,
+    "visual_evidence_summary": "Base prompt evaluation of Enghelab Ave (North Sidewalk - Westbound).",
+    "created_at": "2026-10-25T08:19:39.296929+00:00"
+  },
+  {
+    "evaluation_id": "EVAL_EXPERT_IMG_DD-ENG-WN-01_090",
+    "image_id": "IMG_DD-ENG-WN-01_090",
+    "evaluator_type": "MLLM_EXPERT",
+    "evaluator_id": "mllm_expert_rubric",
+    "effective_sidewalk_width": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Paved sidewalk width 3.2m"
+    },
+    "route_continuity": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Sidewalk continuity audit"
+    },
+    "physical_obstacles": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Mature continuous plane tree line"
+    },
+    "surface_quality": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Commercial bookstores and retail"
+    },
+    "crossing_conditions": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Intersection conditions"
+    },
+    "vegetation_greenery": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Tree canopy assessment"
+    },
+    "route_legibility": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Sightline to metro entrance"
+    },
+    "vitality_activity": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Active retail frontage"
+    },
+    "visual_enclosure": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Height to width human proportion"
+    },
+    "visual_clutter": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Signage order"
+    },
+    "overall_quality": 3.4,
+    "visual_evidence_summary": "Expert urban design audit for Enghelab Ave (North Sidewalk - Westbound). Key factors: Paved sidewalk width 3.2m, Mature continuous plane tree line.",
+    "created_at": "2026-10-25T08:19:39.296929+00:00"
+  },
+  {
+    "evaluation_id": "EVAL_CITIZEN_IMG_DD-ENG-WN-01_090",
+    "image_id": "IMG_DD-ENG-WN-01_090",
+    "evaluator_type": "CITIZEN",
+    "evaluator_id": "Citizen_Median_Rater",
+    "effective_sidewalk_width": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "route_continuity": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "physical_obstacles": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "surface_quality": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "crossing_conditions": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "vegetation_greenery": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "route_legibility": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "vitality_activity": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "visual_enclosure": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "visual_clutter": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "overall_quality": 3.2,
+    "visual_evidence_summary": "Citizen perceptual rating",
+    "created_at": "2026-10-25T08:19:39.296929+00:00"
+  },
+  {
+    "evaluation_id": "EVAL_URBAN_IMG_DD-ENG-WN-01_090",
+    "image_id": "IMG_DD-ENG-WN-01_090",
+    "evaluator_type": "URBAN_EXPERT",
+    "evaluator_id": "Urban_Expert_Median_Rater",
+    "effective_sidewalk_width": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "route_continuity": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "physical_obstacles": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "surface_quality": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "crossing_conditions": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "vegetation_greenery": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "route_legibility": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "vitality_activity": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "visual_enclosure": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "visual_clutter": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "overall_quality": 3.4,
+    "visual_evidence_summary": "Expert urban planner rating",
+    "created_at": "2026-10-25T08:19:39.296929+00:00"
+  },
+  {
+    "evaluation_id": "EVAL_BASE_IMG_DD-ENG-WS-02_270",
+    "image_id": "IMG_DD-ENG-WS-02_270",
+    "evaluator_type": "MLLM_BASE",
+    "evaluator_id": "mllm_base_model",
+    "effective_sidewalk_width": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "General width"
+    },
+    "route_continuity": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Path observed"
+    },
+    "physical_obstacles": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Obstacles visible"
+    },
+    "surface_quality": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Surface visible"
+    },
+    "crossing_conditions": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Crossing visible"
+    },
+    "vegetation_greenery": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Trees present"
+    },
+    "route_legibility": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Wayfinding visible"
+    },
+    "vitality_activity": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Pedestrians visible"
+    },
+    "visual_enclosure": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Street scale"
+    },
+    "visual_clutter": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Clutter observed"
+    },
+    "overall_quality": 3.6,
+    "visual_evidence_summary": "Base prompt evaluation of Enghelab Ave (South Sidewalk - Westbound).",
+    "created_at": "2026-10-25T08:19:39.296929+00:00"
+  },
+  {
+    "evaluation_id": "EVAL_EXPERT_IMG_DD-ENG-WS-02_270",
+    "image_id": "IMG_DD-ENG-WS-02_270",
+    "evaluator_type": "MLLM_EXPERT",
+    "evaluator_id": "mllm_expert_rubric",
+    "effective_sidewalk_width": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Sidewalk width 2.2m"
+    },
+    "route_continuity": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Sidewalk continuity audit"
+    },
+    "physical_obstacles": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Parked motorcycles along curb"
+    },
+    "surface_quality": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Active shopfront transparency"
+    },
+    "crossing_conditions": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Intersection conditions"
+    },
+    "vegetation_greenery": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Tree canopy assessment"
+    },
+    "route_legibility": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Sightline to metro entrance"
+    },
+    "vitality_activity": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Active retail frontage"
+    },
+    "visual_enclosure": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Height to width human proportion"
+    },
+    "visual_clutter": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Signage order"
+    },
+    "overall_quality": 3.1,
+    "visual_evidence_summary": "Expert urban design audit for Enghelab Ave (South Sidewalk - Westbound). Key factors: Sidewalk width 2.2m, Parked motorcycles along curb.",
+    "created_at": "2026-10-25T08:19:39.296929+00:00"
+  },
+  {
+    "evaluation_id": "EVAL_CITIZEN_IMG_DD-ENG-WS-02_270",
+    "image_id": "IMG_DD-ENG-WS-02_270",
+    "evaluator_type": "CITIZEN",
+    "evaluator_id": "Citizen_Median_Rater",
+    "effective_sidewalk_width": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "route_continuity": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "physical_obstacles": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "surface_quality": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "crossing_conditions": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "vegetation_greenery": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "route_legibility": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "vitality_activity": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "visual_enclosure": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "visual_clutter": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "overall_quality": 3.0,
+    "visual_evidence_summary": "Citizen perceptual rating",
+    "created_at": "2026-10-25T08:19:39.296929+00:00"
+  },
+  {
+    "evaluation_id": "EVAL_URBAN_IMG_DD-ENG-WS-02_270",
+    "image_id": "IMG_DD-ENG-WS-02_270",
+    "evaluator_type": "URBAN_EXPERT",
+    "evaluator_id": "Urban_Expert_Median_Rater",
+    "effective_sidewalk_width": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "route_continuity": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "physical_obstacles": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "surface_quality": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "crossing_conditions": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "vegetation_greenery": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "route_legibility": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "vitality_activity": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "visual_enclosure": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "visual_clutter": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "overall_quality": 3.1,
+    "visual_evidence_summary": "Expert urban planner rating",
+    "created_at": "2026-10-25T08:19:39.296929+00:00"
+  },
+  {
+    "evaluation_id": "EVAL_BASE_IMG_DD-ENG-EN-03_090",
+    "image_id": "IMG_DD-ENG-EN-03_090",
+    "evaluator_type": "MLLM_BASE",
+    "evaluator_id": "mllm_base_model",
+    "effective_sidewalk_width": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "General width"
+    },
+    "route_continuity": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Path observed"
+    },
+    "physical_obstacles": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Obstacles visible"
+    },
+    "surface_quality": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Surface visible"
+    },
+    "crossing_conditions": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Crossing visible"
+    },
+    "vegetation_greenery": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Trees present"
+    },
+    "route_legibility": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Wayfinding visible"
+    },
+    "vitality_activity": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Pedestrians visible"
+    },
+    "visual_enclosure": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Street scale"
+    },
+    "visual_clutter": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Clutter observed"
+    },
+    "overall_quality": 4.3,
+    "visual_evidence_summary": "Base prompt evaluation of Enghelab Ave (North Sidewalk - Eastbound towards Pich Shemiran).",
+    "created_at": "2026-10-25T08:19:39.296929+00:00"
+  },
+  {
+    "evaluation_id": "EVAL_EXPERT_IMG_DD-ENG-EN-03_090",
+    "image_id": "IMG_DD-ENG-EN-03_090",
+    "evaluator_type": "MLLM_EXPERT",
+    "evaluator_id": "mllm_expert_rubric",
+    "effective_sidewalk_width": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Generous pedestrian path (3.5m+)"
+    },
+    "route_continuity": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Sidewalk continuity audit"
+    },
+    "physical_obstacles": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Continuous tree shade and planters"
+    },
+    "surface_quality": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Even, non-slip paver stones"
+    },
+    "crossing_conditions": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Intersection conditions"
+    },
+    "vegetation_greenery": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Tree canopy assessment"
+    },
+    "route_legibility": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Sightline to metro entrance"
+    },
+    "vitality_activity": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Active retail frontage"
+    },
+    "visual_enclosure": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Height to width human proportion"
+    },
+    "visual_clutter": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Signage order"
+    },
+    "overall_quality": 4.1,
+    "visual_evidence_summary": "Expert urban design audit for Enghelab Ave (North Sidewalk - Eastbound towards Pich Shemiran). Key factors: Generous pedestrian path (3.5m+), Continuous tree shade and planters.",
+    "created_at": "2026-10-25T08:19:39.296929+00:00"
+  },
+  {
+    "evaluation_id": "EVAL_CITIZEN_IMG_DD-ENG-EN-03_090",
+    "image_id": "IMG_DD-ENG-EN-03_090",
+    "evaluator_type": "CITIZEN",
+    "evaluator_id": "Citizen_Median_Rater",
+    "effective_sidewalk_width": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "route_continuity": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "physical_obstacles": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "surface_quality": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "crossing_conditions": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "vegetation_greenery": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "route_legibility": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "vitality_activity": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "visual_enclosure": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "visual_clutter": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "overall_quality": 4.0,
+    "visual_evidence_summary": "Citizen perceptual rating",
+    "created_at": "2026-10-25T08:19:39.296929+00:00"
+  },
+  {
+    "evaluation_id": "EVAL_URBAN_IMG_DD-ENG-EN-03_090",
+    "image_id": "IMG_DD-ENG-EN-03_090",
+    "evaluator_type": "URBAN_EXPERT",
+    "evaluator_id": "Urban_Expert_Median_Rater",
+    "effective_sidewalk_width": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "route_continuity": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "physical_obstacles": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "surface_quality": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "crossing_conditions": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "vegetation_greenery": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "route_legibility": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "vitality_activity": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "visual_enclosure": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "visual_clutter": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "overall_quality": 4.2,
+    "visual_evidence_summary": "Expert urban planner rating",
+    "created_at": "2026-10-25T08:19:39.296929+00:00"
+  },
+  {
+    "evaluation_id": "EVAL_BASE_IMG_DD-ENG-ES-04_270",
+    "image_id": "IMG_DD-ENG-ES-04_270",
+    "evaluator_type": "MLLM_BASE",
+    "evaluator_id": "mllm_base_model",
+    "effective_sidewalk_width": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "General width"
+    },
+    "route_continuity": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Path observed"
+    },
+    "physical_obstacles": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Obstacles visible"
+    },
+    "surface_quality": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Surface visible"
+    },
+    "crossing_conditions": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Crossing visible"
+    },
+    "vegetation_greenery": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Trees present"
+    },
+    "route_legibility": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Wayfinding visible"
+    },
+    "vitality_activity": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Pedestrians visible"
+    },
+    "visual_enclosure": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Street scale"
+    },
+    "visual_clutter": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Clutter observed"
+    },
+    "overall_quality": 3.5,
+    "visual_evidence_summary": "Base prompt evaluation of Enghelab Ave (South Sidewalk - Eastbound towards Roshanaei).",
+    "created_at": "2026-10-25T08:19:39.296929+00:00"
+  },
+  {
+    "evaluation_id": "EVAL_EXPERT_IMG_DD-ENG-ES-04_270",
+    "image_id": "IMG_DD-ENG-ES-04_270",
+    "evaluator_type": "MLLM_EXPERT",
+    "evaluator_id": "mllm_expert_rubric",
+    "effective_sidewalk_width": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Usable sidewalk path (2.0m)"
+    },
+    "route_continuity": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Sidewalk continuity audit"
+    },
+    "physical_obstacles": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Bus stop waiting enclosure"
+    },
+    "surface_quality": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Some uneven curb ramps"
+    },
+    "crossing_conditions": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Intersection conditions"
+    },
+    "vegetation_greenery": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Tree canopy assessment"
+    },
+    "route_legibility": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Sightline to metro entrance"
+    },
+    "vitality_activity": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Active retail frontage"
+    },
+    "visual_enclosure": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Height to width human proportion"
+    },
+    "visual_clutter": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Signage order"
+    },
+    "overall_quality": 3.2,
+    "visual_evidence_summary": "Expert urban design audit for Enghelab Ave (South Sidewalk - Eastbound towards Roshanaei). Key factors: Usable sidewalk path (2.0m), Bus stop waiting enclosure.",
+    "created_at": "2026-10-25T08:19:39.296929+00:00"
+  },
+  {
+    "evaluation_id": "EVAL_CITIZEN_IMG_DD-ENG-ES-04_270",
+    "image_id": "IMG_DD-ENG-ES-04_270",
+    "evaluator_type": "CITIZEN",
+    "evaluator_id": "Citizen_Median_Rater",
+    "effective_sidewalk_width": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "route_continuity": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "physical_obstacles": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "surface_quality": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "crossing_conditions": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "vegetation_greenery": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "route_legibility": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "vitality_activity": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "visual_enclosure": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "visual_clutter": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "overall_quality": 3.1,
+    "visual_evidence_summary": "Citizen perceptual rating",
+    "created_at": "2026-10-25T08:19:39.296929+00:00"
+  },
+  {
+    "evaluation_id": "EVAL_URBAN_IMG_DD-ENG-ES-04_270",
+    "image_id": "IMG_DD-ENG-ES-04_270",
+    "evaluator_type": "URBAN_EXPERT",
+    "evaluator_id": "Urban_Expert_Median_Rater",
+    "effective_sidewalk_width": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "route_continuity": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "physical_obstacles": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "surface_quality": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "crossing_conditions": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "vegetation_greenery": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "route_legibility": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "vitality_activity": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "visual_enclosure": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "visual_clutter": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "overall_quality": 3.2,
+    "visual_evidence_summary": "Expert urban planner rating",
+    "created_at": "2026-10-25T08:19:39.296929+00:00"
+  },
+  {
+    "evaluation_id": "EVAL_BASE_IMG_DD-SAADI-SW-01_000",
+    "image_id": "IMG_DD-SAADI-SW-01_000",
+    "evaluator_type": "MLLM_BASE",
+    "evaluator_id": "mllm_base_model",
+    "effective_sidewalk_width": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "General width"
+    },
+    "route_continuity": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Path observed"
+    },
+    "physical_obstacles": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Obstacles visible"
+    },
+    "surface_quality": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Surface visible"
+    },
+    "crossing_conditions": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Crossing visible"
+    },
+    "vegetation_greenery": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Trees present"
+    },
+    "route_legibility": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Wayfinding visible"
+    },
+    "vitality_activity": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Pedestrians visible"
+    },
+    "visual_enclosure": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Street scale"
+    },
+    "visual_clutter": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Clutter observed"
+    },
+    "overall_quality": 3.1,
+    "visual_evidence_summary": "Base prompt evaluation of Saadi South Ave (West Sidewalk - towards Manouchehri).",
+    "created_at": "2026-10-25T08:19:39.296929+00:00"
+  },
+  {
+    "evaluation_id": "EVAL_EXPERT_IMG_DD-SAADI-SW-01_000",
+    "image_id": "IMG_DD-SAADI-SW-01_000",
+    "evaluator_type": "MLLM_EXPERT",
+    "evaluator_id": "mllm_expert_rubric",
+    "effective_sidewalk_width": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Sidewalk narrowed by merchant displays"
+    },
+    "route_continuity": {
+      "score": 2,
+      "is_judgeable": true,
+      "reason": "Sidewalk continuity audit"
+    },
+    "physical_obstacles": {
+      "score": 2,
+      "is_judgeable": true,
+      "reason": "Multiple cracked paver tiles"
+    },
+    "surface_quality": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Absence of tree cover"
+    },
+    "crossing_conditions": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Intersection conditions"
+    },
+    "vegetation_greenery": {
+      "score": 1,
+      "is_judgeable": true,
+      "reason": "Tree canopy assessment"
+    },
+    "route_legibility": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Sightline to metro entrance"
+    },
+    "vitality_activity": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Active retail frontage"
+    },
+    "visual_enclosure": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Height to width human proportion"
+    },
+    "visual_clutter": {
+      "score": 2,
+      "is_judgeable": true,
+      "reason": "Signage order"
+    },
+    "overall_quality": 2.7,
+    "visual_evidence_summary": "Expert urban design audit for Saadi South Ave (West Sidewalk - towards Manouchehri). Key factors: Sidewalk narrowed by merchant displays, Multiple cracked paver tiles.",
+    "created_at": "2026-10-25T08:19:39.296929+00:00"
+  },
+  {
+    "evaluation_id": "EVAL_CITIZEN_IMG_DD-SAADI-SW-01_000",
+    "image_id": "IMG_DD-SAADI-SW-01_000",
+    "evaluator_type": "CITIZEN",
+    "evaluator_id": "Citizen_Median_Rater",
+    "effective_sidewalk_width": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "route_continuity": {
+      "score": 2,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "physical_obstacles": {
+      "score": 2,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "surface_quality": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "crossing_conditions": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "vegetation_greenery": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "route_legibility": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "vitality_activity": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "visual_enclosure": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "visual_clutter": {
+      "score": 2,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "overall_quality": 2.6,
+    "visual_evidence_summary": "Citizen perceptual rating",
+    "created_at": "2026-10-25T08:19:39.296929+00:00"
+  },
+  {
+    "evaluation_id": "EVAL_URBAN_IMG_DD-SAADI-SW-01_000",
+    "image_id": "IMG_DD-SAADI-SW-01_000",
+    "evaluator_type": "URBAN_EXPERT",
+    "evaluator_id": "Urban_Expert_Median_Rater",
+    "effective_sidewalk_width": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "route_continuity": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "physical_obstacles": {
+      "score": 2,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "surface_quality": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "crossing_conditions": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "vegetation_greenery": {
+      "score": 1,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "route_legibility": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "vitality_activity": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "visual_enclosure": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "visual_clutter": {
+      "score": 2,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "overall_quality": 2.8,
+    "visual_evidence_summary": "Expert urban planner rating",
+    "created_at": "2026-10-25T08:19:39.296929+00:00"
+  },
+  {
+    "evaluation_id": "EVAL_BASE_IMG_DD-SAADI-SE-02_000",
+    "image_id": "IMG_DD-SAADI-SE-02_000",
+    "evaluator_type": "MLLM_BASE",
+    "evaluator_id": "mllm_base_model",
+    "effective_sidewalk_width": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "General width"
+    },
+    "route_continuity": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Path observed"
+    },
+    "physical_obstacles": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Obstacles visible"
+    },
+    "surface_quality": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Surface visible"
+    },
+    "crossing_conditions": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Crossing visible"
+    },
+    "vegetation_greenery": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Trees present"
+    },
+    "route_legibility": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Wayfinding visible"
+    },
+    "vitality_activity": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Pedestrians visible"
+    },
+    "visual_enclosure": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Street scale"
+    },
+    "visual_clutter": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Clutter observed"
+    },
+    "overall_quality": 3.0,
+    "visual_evidence_summary": "Base prompt evaluation of Saadi South Ave (East Sidewalk).",
+    "created_at": "2026-10-25T08:19:39.296929+00:00"
+  },
+  {
+    "evaluation_id": "EVAL_EXPERT_IMG_DD-SAADI-SE-02_000",
+    "image_id": "IMG_DD-SAADI-SE-02_000",
+    "evaluator_type": "MLLM_EXPERT",
+    "evaluator_id": "mllm_expert_rubric",
+    "effective_sidewalk_width": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Narrow pedestrian clear zone (<1.5m)"
+    },
+    "route_continuity": {
+      "score": 2,
+      "is_judgeable": true,
+      "reason": "Sidewalk continuity audit"
+    },
+    "physical_obstacles": {
+      "score": 2,
+      "is_judgeable": true,
+      "reason": "Utility box obstruction"
+    },
+    "surface_quality": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Significant visual signage clutter"
+    },
+    "crossing_conditions": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Intersection conditions"
+    },
+    "vegetation_greenery": {
+      "score": 1,
+      "is_judgeable": true,
+      "reason": "Tree canopy assessment"
+    },
+    "route_legibility": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Sightline to metro entrance"
+    },
+    "vitality_activity": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Active retail frontage"
+    },
+    "visual_enclosure": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Height to width human proportion"
+    },
+    "visual_clutter": {
+      "score": 2,
+      "is_judgeable": true,
+      "reason": "Signage order"
+    },
+    "overall_quality": 2.6,
+    "visual_evidence_summary": "Expert urban design audit for Saadi South Ave (East Sidewalk). Key factors: Narrow pedestrian clear zone (<1.5m), Utility box obstruction.",
+    "created_at": "2026-10-25T08:19:39.296929+00:00"
+  },
+  {
+    "evaluation_id": "EVAL_CITIZEN_IMG_DD-SAADI-SE-02_000",
+    "image_id": "IMG_DD-SAADI-SE-02_000",
+    "evaluator_type": "CITIZEN",
+    "evaluator_id": "Citizen_Median_Rater",
+    "effective_sidewalk_width": {
+      "score": 2,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "route_continuity": {
+      "score": 2,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "physical_obstacles": {
+      "score": 2,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "surface_quality": {
+      "score": 2,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "crossing_conditions": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "vegetation_greenery": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "route_legibility": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "vitality_activity": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "visual_enclosure": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "visual_clutter": {
+      "score": 2,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "overall_quality": 2.5,
+    "visual_evidence_summary": "Citizen perceptual rating",
+    "created_at": "2026-10-25T08:19:39.296929+00:00"
+  },
+  {
+    "evaluation_id": "EVAL_URBAN_IMG_DD-SAADI-SE-02_000",
+    "image_id": "IMG_DD-SAADI-SE-02_000",
+    "evaluator_type": "URBAN_EXPERT",
+    "evaluator_id": "Urban_Expert_Median_Rater",
+    "effective_sidewalk_width": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "route_continuity": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "physical_obstacles": {
+      "score": 2,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "surface_quality": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "crossing_conditions": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "vegetation_greenery": {
+      "score": 1,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "route_legibility": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "vitality_activity": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "visual_enclosure": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "visual_clutter": {
+      "score": 2,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "overall_quality": 2.7,
+    "visual_evidence_summary": "Expert urban planner rating",
+    "created_at": "2026-10-25T08:19:39.296929+00:00"
+  },
+  {
+    "evaluation_id": "EVAL_BASE_IMG_DD-MOFATTEH-NW-01_180",
+    "image_id": "IMG_DD-MOFATTEH-NW-01_180",
+    "evaluator_type": "MLLM_BASE",
+    "evaluator_id": "mllm_base_model",
+    "effective_sidewalk_width": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "General width"
+    },
+    "route_continuity": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Path observed"
+    },
+    "physical_obstacles": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Obstacles visible"
+    },
+    "surface_quality": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Surface visible"
+    },
+    "crossing_conditions": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Crossing visible"
+    },
+    "vegetation_greenery": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Trees present"
+    },
+    "route_legibility": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Wayfinding visible"
+    },
+    "vitality_activity": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Pedestrians visible"
+    },
+    "visual_enclosure": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Street scale"
+    },
+    "visual_clutter": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Clutter observed"
+    },
+    "overall_quality": 4.2,
+    "visual_evidence_summary": "Base prompt evaluation of Mofatteh Ave (West Sidewalk - towards Shiroudi).",
+    "created_at": "2026-10-25T08:19:39.296929+00:00"
+  },
+  {
+    "evaluation_id": "EVAL_EXPERT_IMG_DD-MOFATTEH-NW-01_180",
+    "image_id": "IMG_DD-MOFATTEH-NW-01_180",
+    "evaluator_type": "MLLM_EXPERT",
+    "evaluator_id": "mllm_expert_rubric",
+    "effective_sidewalk_width": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Wide unobstructed sidewalk (>3.0m)"
+    },
+    "route_continuity": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Sidewalk continuity audit"
+    },
+    "physical_obstacles": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Healthy roadside tree line"
+    },
+    "surface_quality": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Smooth paver surface"
+    },
+    "crossing_conditions": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Intersection conditions"
+    },
+    "vegetation_greenery": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Tree canopy assessment"
+    },
+    "route_legibility": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Sightline to metro entrance"
+    },
+    "vitality_activity": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Active retail frontage"
+    },
+    "visual_enclosure": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Height to width human proportion"
+    },
+    "visual_clutter": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Signage order"
+    },
+    "overall_quality": 4.0,
+    "visual_evidence_summary": "Expert urban design audit for Mofatteh Ave (West Sidewalk - towards Shiroudi). Key factors: Wide unobstructed sidewalk (>3.0m), Healthy roadside tree line.",
+    "created_at": "2026-10-25T08:19:39.296929+00:00"
+  },
+  {
+    "evaluation_id": "EVAL_CITIZEN_IMG_DD-MOFATTEH-NW-01_180",
+    "image_id": "IMG_DD-MOFATTEH-NW-01_180",
+    "evaluator_type": "CITIZEN",
+    "evaluator_id": "Citizen_Median_Rater",
+    "effective_sidewalk_width": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "route_continuity": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "physical_obstacles": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "surface_quality": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "crossing_conditions": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "vegetation_greenery": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "route_legibility": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "vitality_activity": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "visual_enclosure": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "visual_clutter": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "overall_quality": 3.9,
+    "visual_evidence_summary": "Citizen perceptual rating",
+    "created_at": "2026-10-25T08:19:39.296929+00:00"
+  },
+  {
+    "evaluation_id": "EVAL_URBAN_IMG_DD-MOFATTEH-NW-01_180",
+    "image_id": "IMG_DD-MOFATTEH-NW-01_180",
+    "evaluator_type": "URBAN_EXPERT",
+    "evaluator_id": "Urban_Expert_Median_Rater",
+    "effective_sidewalk_width": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "route_continuity": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "physical_obstacles": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "surface_quality": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "crossing_conditions": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "vegetation_greenery": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "route_legibility": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "vitality_activity": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "visual_enclosure": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "visual_clutter": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "overall_quality": 4.1,
+    "visual_evidence_summary": "Expert urban planner rating",
+    "created_at": "2026-10-25T08:19:39.296929+00:00"
+  },
+  {
+    "evaluation_id": "EVAL_BASE_IMG_DD-MOFATTEH-NE-02_180",
+    "image_id": "IMG_DD-MOFATTEH-NE-02_180",
+    "evaluator_type": "MLLM_BASE",
+    "evaluator_id": "mllm_base_model",
+    "effective_sidewalk_width": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "General width"
+    },
+    "route_continuity": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Path observed"
+    },
+    "physical_obstacles": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Obstacles visible"
+    },
+    "surface_quality": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Surface visible"
+    },
+    "crossing_conditions": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Crossing visible"
+    },
+    "vegetation_greenery": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Trees present"
+    },
+    "route_legibility": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Wayfinding visible"
+    },
+    "vitality_activity": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Pedestrians visible"
+    },
+    "visual_enclosure": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Street scale"
+    },
+    "visual_clutter": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Clutter observed"
+    },
+    "overall_quality": 3.8,
+    "visual_evidence_summary": "Base prompt evaluation of Mofatteh Ave (East Sidewalk - towards Taleghani).",
+    "created_at": "2026-10-25T08:19:39.296929+00:00"
+  },
+  {
+    "evaluation_id": "EVAL_EXPERT_IMG_DD-MOFATTEH-NE-02_180",
+    "image_id": "IMG_DD-MOFATTEH-NE-02_180",
+    "evaluator_type": "MLLM_EXPERT",
+    "evaluator_id": "mllm_expert_rubric",
+    "effective_sidewalk_width": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Continuous sidewalk corridor"
+    },
+    "route_continuity": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Sidewalk continuity audit"
+    },
+    "physical_obstacles": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Adequate shade trees"
+    },
+    "surface_quality": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Moderate pedestrian footfall"
+    },
+    "crossing_conditions": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Intersection conditions"
+    },
+    "vegetation_greenery": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Tree canopy assessment"
+    },
+    "route_legibility": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Sightline to metro entrance"
+    },
+    "vitality_activity": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Active retail frontage"
+    },
+    "visual_enclosure": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Height to width human proportion"
+    },
+    "visual_clutter": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Signage order"
+    },
+    "overall_quality": 3.5,
+    "visual_evidence_summary": "Expert urban design audit for Mofatteh Ave (East Sidewalk - towards Taleghani). Key factors: Continuous sidewalk corridor, Adequate shade trees.",
+    "created_at": "2026-10-25T08:19:39.296929+00:00"
+  },
+  {
+    "evaluation_id": "EVAL_CITIZEN_IMG_DD-MOFATTEH-NE-02_180",
+    "image_id": "IMG_DD-MOFATTEH-NE-02_180",
+    "evaluator_type": "CITIZEN",
+    "evaluator_id": "Citizen_Median_Rater",
+    "effective_sidewalk_width": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "route_continuity": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "physical_obstacles": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "surface_quality": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "crossing_conditions": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "vegetation_greenery": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "route_legibility": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "vitality_activity": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "visual_enclosure": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "visual_clutter": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "overall_quality": 3.4,
+    "visual_evidence_summary": "Citizen perceptual rating",
+    "created_at": "2026-10-25T08:19:39.296929+00:00"
+  },
+  {
+    "evaluation_id": "EVAL_URBAN_IMG_DD-MOFATTEH-NE-02_180",
+    "image_id": "IMG_DD-MOFATTEH-NE-02_180",
+    "evaluator_type": "URBAN_EXPERT",
+    "evaluator_id": "Urban_Expert_Median_Rater",
+    "effective_sidewalk_width": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "route_continuity": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "physical_obstacles": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "surface_quality": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "crossing_conditions": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "vegetation_greenery": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "route_legibility": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "vitality_activity": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "visual_enclosure": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "visual_clutter": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "overall_quality": 3.6,
+    "visual_evidence_summary": "Expert urban planner rating",
+    "created_at": "2026-10-25T08:19:39.296929+00:00"
+  },
+  {
+    "evaluation_id": "EVAL_BASE_IMG_DD-CROSSING-DD-01_090",
+    "image_id": "IMG_DD-CROSSING-DD-01_090",
+    "evaluator_type": "MLLM_BASE",
+    "evaluator_id": "mllm_base_model",
+    "effective_sidewalk_width": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "General width"
+    },
+    "route_continuity": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Path observed"
+    },
+    "physical_obstacles": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Obstacles visible"
+    },
+    "surface_quality": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Surface visible"
+    },
+    "crossing_conditions": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Crossing visible"
+    },
+    "vegetation_greenery": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Trees present"
+    },
+    "route_legibility": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Wayfinding visible"
+    },
+    "vitality_activity": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Pedestrians visible"
+    },
+    "visual_enclosure": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Street scale"
+    },
+    "visual_clutter": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Clutter observed"
+    },
+    "overall_quality": 3.7,
+    "visual_evidence_summary": "Base prompt evaluation of Darvazeh Dowlat Intersection & BRT Crosswalk.",
+    "created_at": "2026-10-25T08:19:39.296929+00:00"
+  },
+  {
+    "evaluation_id": "EVAL_EXPERT_IMG_DD-CROSSING-DD-01_090",
+    "image_id": "IMG_DD-CROSSING-DD-01_090",
+    "evaluator_type": "MLLM_EXPERT",
+    "evaluator_id": "mllm_expert_rubric",
+    "effective_sidewalk_width": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Direct access to Metro Lines 1 & 4 entrances"
+    },
+    "route_continuity": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Sidewalk continuity audit"
+    },
+    "physical_obstacles": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "BRT Line 1 enclosed pedestrian platform"
+    },
+    "surface_quality": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Signalized zebra crosswalks"
+    },
+    "crossing_conditions": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Intersection conditions"
+    },
+    "vegetation_greenery": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Tree canopy assessment"
+    },
+    "route_legibility": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Sightline to metro entrance"
+    },
+    "vitality_activity": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": "Active retail frontage"
+    },
+    "visual_enclosure": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Height to width human proportion"
+    },
+    "visual_clutter": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": "Signage order"
+    },
+    "overall_quality": 3.4,
+    "visual_evidence_summary": "Expert urban design audit for Darvazeh Dowlat Intersection & BRT Crosswalk. Key factors: Direct access to Metro Lines 1 & 4 entrances, BRT Line 1 enclosed pedestrian platform.",
+    "created_at": "2026-10-25T08:19:39.296929+00:00"
+  },
+  {
+    "evaluation_id": "EVAL_CITIZEN_IMG_DD-CROSSING-DD-01_090",
+    "image_id": "IMG_DD-CROSSING-DD-01_090",
+    "evaluator_type": "CITIZEN",
+    "evaluator_id": "Citizen_Median_Rater",
+    "effective_sidewalk_width": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "route_continuity": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "physical_obstacles": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "surface_quality": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "crossing_conditions": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "vegetation_greenery": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "route_legibility": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "vitality_activity": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "visual_enclosure": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "visual_clutter": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "overall_quality": 3.3,
+    "visual_evidence_summary": "Citizen perceptual rating",
+    "created_at": "2026-10-25T08:19:39.296929+00:00"
+  },
+  {
+    "evaluation_id": "EVAL_URBAN_IMG_DD-CROSSING-DD-01_090",
+    "image_id": "IMG_DD-CROSSING-DD-01_090",
+    "evaluator_type": "URBAN_EXPERT",
+    "evaluator_id": "Urban_Expert_Median_Rater",
+    "effective_sidewalk_width": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "route_continuity": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "physical_obstacles": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "surface_quality": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "crossing_conditions": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "vegetation_greenery": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "route_legibility": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "vitality_activity": {
+      "score": 4,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "visual_enclosure": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "visual_clutter": {
+      "score": 3,
+      "is_judgeable": true,
+      "reason": ""
+    },
+    "overall_quality": 3.5,
+    "visual_evidence_summary": "Expert urban planner rating",
+    "created_at": "2026-10-25T08:19:39.296929+00:00"
+  }
+]
